@@ -17914,6 +17914,7 @@
     "pegy_at_entry": 2.09,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-02",
+    "dynamic_sl_source": null
   }
 ]
