@@ -3,67 +3,34 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-03 19:30 IST
+NSE bhavcopy analysis — generated 2026-12-04 19:30 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 3
-Recommendations: 1 BUY  +  1 SELL
-
-Top 1 BUY candidates:
-------------------------------------------------------------
-  • EMCURE          (Emcure Pharmaceuticals Ltd    )  close ₹2227.40  -5.31%  bias STRONG_SELL
-        → BUY-LEAN (tech=STRONG_SELL, signal net +5)
-        TRADE PLAN (BUY):
-          - Entry zone (probable): above ₹2256.09
-          - Strict stop-loss:      ₹2248.69
-          - Best stop-loss:        ₹2205.20
-          - Target-3 (150%):       ₹2766.20
-          - Target-4 (161.8%):     ₹2851.73
-          - Target-5 (261.8%):     ₹3576.53
-          - Swing anchor:          low ₹1679.00  ↔  high ₹2403.80
-        PROS (signals):
-          - Upper third of 52-week range (84%)
-          - +19% over the last month
-          - +64% over the year
-          - Trading above the 200-day SMA
-          - Volume surge — 5d avg is 3.5× the 30d avg
-          - Volume highest in 1 year (HVY)
-          - Healthy liquidity (~₹87.5cr daily turnover)
-        CONS (signals):
-          - Closed near the day's low (CLV -0.71) — sellers dumped into the volume
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 42,140 Cr. | P/E 37.9 | ROCE 24.0 % | ROE 20.1 % | DivYield 0.16 % | BookVal ₹ 282 | PEG 2.11 (5Y) | PEGY 2.09
-        CONS (screener.in):
-          - Stock is trading at 7.89 times its book value
-        https://www.screener.in/company/EMCURE/consolidated/
+Pure_on_Volume hits (BUY): 5
+Recommendations: 0 BUY  +  1 SELL
 
 Top 1 SELL candidates (high-volume distribution):
 ------------------------------------------------------------
-  • MTARTECH        (MTAR Technologies Ltd         )  close ₹7037.50  -0.14%  bias STRONG_SELL
-        → BUY-LEAN (tech=STRONG_SELL, signal net +4)
+  • TIMKEN          (Timken India Ltd              )  close ₹2971.20  -3.64%  bias STRONG_SELL
+        → SELL-LEAN (tech=STRONG_SELL, signal net 0)
         PROS (signals):
-          - Upper third of 52-week range (74%)
-          - +214% off 52-week low (turnaround)
-          - +172% over the year
-          - Trading above the 200-day SMA
-          - Volume surge — 5d avg is 2.0× the 30d avg
+          - Volume surge — 5d avg is 2.6× the 30d avg
+          - Delivery % rising — recent 65% vs 30d 57% (+7pp accumulation)
           - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹182.0cr daily turnover)
+          - Healthy liquidity (~₹16.4cr daily turnover)
         CONS (signals):
-          - High volatility (88% annualised)
-          - Delivery % falling — recent 41% vs 30d 54% (-12pp distribution)
+          - Lower third of 52-week range (23%)
+          - Trading below the 200-day SMA
+          - Closed near the day's low (CLV -0.73) — sellers dumped into the volume
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 21,611 Cr. | P/E 159 | ROCE 15.1 % | ROE 12.4 % | DivYield 0.00 % | BookVal ₹ 267 | PEG 9.94 (5Y) | PEGY 9.94
+        FUNDAMENTALS (screener.in): MCap ₹ 22,353 Cr. | P/E 49.3 | ROCE 19.0 % | ROE 14.3 % | DivYield 0.08 % | BookVal ₹ 417
         PROS (screener.in):
-          - Company is expected to give good quarter
-          - Company's working capital requirements have reduced from 143 days to 68.7 days
+          - Company has reduced debt.
+          - Company is almost debt free.
         CONS (screener.in):
-          - Stock is trading at 26.3 times its book value
-          - Though the company is reporting repeated profits, it is not paying out dividend
-          - Company has a low return on equity of 9.52% over last 3 years.
-          - Debtor days have increased from 115 to 140 days.
-          - Promoter holding has decreased over last 3 years: -9.91%
-        https://www.screener.in/company/MTARTECH/consolidated/
+          - Stock is trading at 7.13 times its book value
+          - Promoter holding has decreased over last 3 years: -6.65%
+        https://www.screener.in/company/TIMKEN/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
