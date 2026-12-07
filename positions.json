@@ -7585,7 +7585,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "strategy_version": 1,
     "tranches": [
       {
@@ -17566,7 +17566,7 @@
     "pegy_at_entry": null,
     "peg_source": "",
     "supertrend_active": false,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "dynamic_sl_source": null
   },
   {
@@ -17914,7 +17914,7 @@
     "pegy_at_entry": 2.09,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "dynamic_sl_source": null
   }
 ]
