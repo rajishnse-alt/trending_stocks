@@ -7585,7 +7585,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "strategy_version": 1,
     "tranches": [
       {
@@ -17566,7 +17566,7 @@
     "pegy_at_entry": null,
     "peg_source": "",
     "supertrend_active": false,
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "dynamic_sl_source": null
   },
   {
@@ -17914,7 +17914,118 @@
     "pegy_at_entry": 2.09,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "dynamic_sl_source": null
+  },
+  {
+    "symbol": "ANTHEM",
+    "name": "Anthem Biosciences Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-08",
+    "suggested_close": 1018.1,
+    "entry": 1047.38,
+    "fill_trigger": 1056.9289716435344,
+    "qty": 16,
+    "position_value": 16910.86,
+    "actual_risk_pct": 0.713,
+    "position_pct": 11.859,
+    "risk_pct": 0.75,
+    "stop_pct": 6.324,
+    "stoploss": 990.0861701387951,
+    "original_stoploss": 990.0861701387951,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 995.6121,
+    "swing_low": 579.15,
+    "swing_high": 1109.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 1123.7717731482737
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 1190.614574653013
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 1257.4573761577524
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 1436.4473
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 1690.0460000000003
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 38.1958865741367,
+    "reward_risk": 4.742410868790261,
+    "score_total": 73.2,
+    "score_vol": 14.8,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 15.5,
+    "score_momentum": 9.8,
+    "score_sector": 1.4,
+    "rs_rank_pct": 84.90945674044266,
+    "peg_at_entry": 5.34,
+    "pegy_at_entry": 5.28,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-08"
   }
 ]

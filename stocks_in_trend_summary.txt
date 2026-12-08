@@ -3,35 +3,62 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-07 19:30 IST
+NSE bhavcopy analysis — generated 2026-12-08 19:30 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 7
-Recommendations: 0 BUY  +  1 SELL
+Pure_on_Volume hits (BUY): 5
+Recommendations: 1 BUY  +  1 SELL
+
+Top 1 BUY candidates:
+------------------------------------------------------------
+  • ANTHEM          (Anthem Biosciences Ltd        )  close ₹1018.10  -7.58%  bias STRONG_SELL
+        → BUY-LEAN (tech=STRONG_SELL, signal net +4)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹1047.38
+          - Strict stop-loss:      ₹995.61
+          - Best stop-loss:        ₹963.82
+          - Target-3 (150%):       ₹1373.93
+          - Target-4 (161.8%):     ₹1436.45
+          - Target-5 (261.8%):     ₹1966.30
+          - Swing anchor:          low ₹579.15  ↔  high ₹1109.00
+        PROS (signals):
+          - Upper third of 52-week range (83%)
+          - +61% over the year
+          - Bullish SMA stack (close > 20 > 50 > 200)
+          - Volume surge — 5d avg is 3.2× the 30d avg
+          - Volume highest in 1 year (HVY)
+          - Healthy liquidity (~₹68.1cr daily turnover)
+        CONS (signals):
+          - Delivery % falling — recent 45% vs 30d 51% (-6pp distribution)
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 57,341 Cr. | P/E 90.8 | ROCE 30.4 % | ROE 22.3 % | DivYield 0.20 % | BookVal ₹ 58.2 | PEG 5.34 (5Y) | PEGY 5.28
+        PROS (screener.in):
+          - Company has reduced debt.
+          - Company is almost debt free.
+          - Company's working capital requirements have reduced from 118 days to 92.3 days
+        CONS (screener.in):
+          - Stock is trading at 17.5 times its book value
+        https://www.screener.in/company/ANTHEM/consolidated/
 
 Top 1 SELL candidates (high-volume distribution):
 ------------------------------------------------------------
-  • TENNIND         (Tenneco Clean Air India Ltd   )  close ₹450.05  -0.49%  bias STRONG_SELL
-        → STRONG SELL (tech=STRONG_SELL, signal net -2)
+  • ADANIPOWER      (Adani Power Ltd               )  close ₹186.94  -5.47%  bias SELL
+        → HOLD / MIXED (tech=SELL, signal net 1)
         PROS (signals):
-          - Delivery % rising — recent 70% vs 30d 59% (+11pp accumulation)
-          - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹39.0cr daily turnover)
+          - Volume surge — 5d avg is 4.4× the 30d avg
+          - Volume highest in 4 years (HVE) — strongest possible breakout signal
+          - Healthy liquidity (~₹797.8cr daily turnover)
         CONS (signals):
-          - Trading near 52-week low (13% of range)
-          - 31% off 52-week high
           - Trading below the 200-day SMA
-          - Closed near the day's low (CLV -0.72) — sellers dumped into the volume
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 18,144 Cr. | P/E 28.2 | ROCE 60.8 % | ROE 44.4 % | DivYield 0.00 % | BookVal ₹ 38.1 | PEG 1.57 (3Y) | PEGY 1.57
+        FUNDAMENTALS (screener.in): MCap ₹ 3,61,899 Cr. | P/E 19.9 | ROCE 17.2 % | ROE 21.1 % | DivYield 0.00 % | BookVal ₹ 39.8 | PEG 0.34 (5Y) | PEGY 0.34
         PROS (screener.in):
-          - Company is almost debt free.
-          - Company has a good return on equity (ROE) track record: 3 Years ROE 42.0%
-          - Company has been maintaining a healthy dividend payout of 100.0%
+          - Company is expected to give good quarter
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 31.8%
         CONS (screener.in):
-          - Stock is trading at 11.8 times its book value
-          - Promoter holding has decreased over last quarter: -15.0%
-        https://www.screener.in/company/TENNIND/consolidated/
+          - Though the company is reporting repeated profits, it is not paying out dividend
+          - Company might be capitalizing the interest cost
+        https://www.screener.in/company/ADANIPOWER/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
