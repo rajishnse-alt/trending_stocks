@@ -3,62 +3,53 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-08 19:30 IST
+NSE bhavcopy analysis — generated 2026-12-09 19:30 IST
 ============================================================
 
 Pure_on_Volume hits (BUY): 5
-Recommendations: 1 BUY  +  1 SELL
+Recommendations: 0 BUY  +  2 SELL
 
-Top 1 BUY candidates:
+Top 2 SELL candidates (high-volume distribution):
 ------------------------------------------------------------
-  • ANTHEM          (Anthem Biosciences Ltd        )  close ₹1018.10  -7.58%  bias STRONG_SELL
-        → BUY-LEAN (tech=STRONG_SELL, signal net +4)
-        TRADE PLAN (BUY):
-          - Entry zone (probable): above ₹1047.38
-          - Strict stop-loss:      ₹995.61
-          - Best stop-loss:        ₹963.82
-          - Target-3 (150%):       ₹1373.93
-          - Target-4 (161.8%):     ₹1436.45
-          - Target-5 (261.8%):     ₹1966.30
-          - Swing anchor:          low ₹579.15  ↔  high ₹1109.00
+  • BERGEPAINT      (Berger Paints India Ltd       )  close ₹445.50  -2.42%  bias STRONG_SELL
+        → HOLD / MIXED (tech=STRONG_SELL, signal net 1)
         PROS (signals):
-          - Upper third of 52-week range (83%)
-          - +61% over the year
-          - Bullish SMA stack (close > 20 > 50 > 200)
-          - Volume surge — 5d avg is 3.2× the 30d avg
-          - Volume highest in 1 year (HVY)
-          - Healthy liquidity (~₹68.1cr daily turnover)
+          - Volume surge — 5d avg is 2.3× the 30d avg
+          - Delivery % rising — recent 67% vs 30d 56% (+11pp accumulation)
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹18.3cr daily turnover)
         CONS (signals):
-          - Delivery % falling — recent 45% vs 30d 51% (-6pp distribution)
+          - Lower third of 52-week range (29%)
+          - Bearish SMA stack (close < 20 < 50 < 200)
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 57,341 Cr. | P/E 90.8 | ROCE 30.4 % | ROE 22.3 % | DivYield 0.20 % | BookVal ₹ 58.2 | PEG 5.34 (5Y) | PEGY 5.28
+        FUNDAMENTALS (screener.in): MCap ₹ 51,923 Cr. | P/E 41.9 | ROCE 21.6 % | ROE 17.3 % | DivYield 0.90 % | BookVal ₹ 60.7 | PEG 4.19 (5Y) | PEGY 3.84
         PROS (screener.in):
-          - Company has reduced debt.
-          - Company is almost debt free.
-          - Company's working capital requirements have reduced from 118 days to 92.3 days
+          - Company has been maintaining a healthy dividend payout of 38.0%
         CONS (screener.in):
-          - Stock is trading at 17.5 times its book value
-        https://www.screener.in/company/ANTHEM/consolidated/
+          - Stock is trading at 7.34 times its book value
+          - The company has delivered a poor sales growth of 11.8% over past five years.
+        https://www.screener.in/company/BERGEPAINT/consolidated/
 
-Top 1 SELL candidates (high-volume distribution):
-------------------------------------------------------------
-  • ADANIPOWER      (Adani Power Ltd               )  close ₹186.94  -5.47%  bias SELL
-        → HOLD / MIXED (tech=SELL, signal net 1)
+  • UPL             (UPL Ltd                       )  close ₹551.80  -2.34%  bias SELL
+        → STRONG SELL (tech=SELL, signal net -4)
         PROS (signals):
-          - Volume surge — 5d avg is 4.4× the 30d avg
-          - Volume highest in 4 years (HVE) — strongest possible breakout signal
-          - Healthy liquidity (~₹797.8cr daily turnover)
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹140.7cr daily turnover)
         CONS (signals):
+          - Lower third of 52-week range (22%)
+          - 32% off 52-week high
+          - -26% over the year
           - Trading below the 200-day SMA
+          - Delivery % falling — recent 35% vs 30d 44% (-10pp distribution)
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 3,61,899 Cr. | P/E 19.9 | ROCE 17.2 % | ROE 21.1 % | DivYield 0.00 % | BookVal ₹ 39.8 | PEG 0.34 (5Y) | PEGY 0.34
+        FUNDAMENTALS (screener.in): MCap ₹ 46,649 Cr. | P/E 24.4 | ROCE 10.1 % | ROE 5.64 % | DivYield 1.09 % | BookVal ₹ 413
         PROS (screener.in):
-          - Company is expected to give good quarter
-          - Company has a good return on equity (ROE) track record: 3 Years ROE 31.8%
+          - Company has been maintaining a healthy dividend payout of 24.4%
         CONS (screener.in):
-          - Though the company is reporting repeated profits, it is not paying out dividend
-          - Company might be capitalizing the interest cost
-        https://www.screener.in/company/ADANIPOWER/consolidated/
+          - Company has low interest coverage ratio.
+          - The company has delivered a poor sales growth of 6.02% over past five years.
+          - Company has a low return on equity of 1.87% over last 3 years.
+        https://www.screener.in/company/UPL/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
