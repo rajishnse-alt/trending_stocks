@@ -3,53 +3,45 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-09 19:30 IST
+NSE bhavcopy analysis — generated 2026-12-10 19:30 IST
 ============================================================
 
 Pure_on_Volume hits (BUY): 5
-Recommendations: 0 BUY  +  2 SELL
+Recommendations: 1 BUY  +  0 SELL
 
-Top 2 SELL candidates (high-volume distribution):
+Top 1 BUY candidates:
 ------------------------------------------------------------
-  • BERGEPAINT      (Berger Paints India Ltd       )  close ₹445.50  -2.42%  bias STRONG_SELL
-        → HOLD / MIXED (tech=STRONG_SELL, signal net 1)
+  • PTCIL           (PTC Industries Ltd            )  close ₹24415.00  +2.91%  bias STRONG_BUY
+        → STRONG BUY (tech=STRONG_BUY, signal net +7)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹23683.50
+          - Strict stop-loss:      ₹22774.64
+          - Best stop-loss:        ₹21194.50
+          - Target-3 (150%):       ₹34585.50
+          - Target-4 (161.8%):     ₹36165.64
+          - Target-5 (261.8%):     ₹49556.64
+          - Swing anchor:          low ₹14499.00  ↔  high ₹27890.00
         PROS (signals):
+          - Upper third of 52-week range (74%)
+          - Trading above the 200-day SMA
           - Volume surge — 5d avg is 2.3× the 30d avg
-          - Delivery % rising — recent 67% vs 30d 56% (+11pp accumulation)
           - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹18.3cr daily turnover)
-        CONS (signals):
-          - Lower third of 52-week range (29%)
-          - Bearish SMA stack (close < 20 < 50 < 200)
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 51,923 Cr. | P/E 41.9 | ROCE 21.6 % | ROE 17.3 % | DivYield 0.90 % | BookVal ₹ 60.7 | PEG 4.19 (5Y) | PEGY 3.84
+          - Closed near the day's high (CLV +0.72) — buyers absorbed the volume
+          - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
+          - Healthy liquidity (~₹69.9cr daily turnover)
+        FUNDAMENTALS (screener.in): MCap ₹ 38,707 Cr. | P/E 275 | ROCE 8.59 % | ROE 7.16 % | DivYield 0.00 % | BookVal ₹ 1,049 | PEG 2.70 (5Y) | PEGY 2.70
         PROS (screener.in):
-          - Company has been maintaining a healthy dividend payout of 38.0%
+          - Company is expected to give good quarter
+          - Company has delivered good profit growth of 102% CAGR over last 5 years
+          - Company's median sales growth is 19.9% of last 10 years
         CONS (screener.in):
-          - Stock is trading at 7.34 times its book value
-          - The company has delivered a poor sales growth of 11.8% over past five years.
-        https://www.screener.in/company/BERGEPAINT/consolidated/
-
-  • UPL             (UPL Ltd                       )  close ₹551.80  -2.34%  bias SELL
-        → STRONG SELL (tech=SELL, signal net -4)
-        PROS (signals):
-          - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹140.7cr daily turnover)
-        CONS (signals):
-          - Lower third of 52-week range (22%)
-          - 32% off 52-week high
-          - -26% over the year
-          - Trading below the 200-day SMA
-          - Delivery % falling — recent 35% vs 30d 44% (-10pp distribution)
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 46,649 Cr. | P/E 24.4 | ROCE 10.1 % | ROE 5.64 % | DivYield 1.09 % | BookVal ₹ 413
-        PROS (screener.in):
-          - Company has been maintaining a healthy dividend payout of 24.4%
-        CONS (screener.in):
-          - Company has low interest coverage ratio.
-          - The company has delivered a poor sales growth of 6.02% over past five years.
-          - Company has a low return on equity of 1.87% over last 3 years.
-        https://www.screener.in/company/UPL/consolidated/
+          - Stock is trading at 23.3 times its book value
+          - Though the company is reporting repeated profits, it is not paying out dividend
+          - Promoter holding has decreased over last quarter: -3.26%
+          - Company has a low return on equity of 7.06% over last 3 years.
+          - Company might be capitalizing the interest cost
+          - Company has high debtors of 166 days.
+        https://www.screener.in/company/PTCIL/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
