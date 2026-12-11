@@ -3,45 +3,70 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-10 19:30 IST
+NSE bhavcopy analysis — generated 2026-12-11 19:32 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 5
-Recommendations: 1 BUY  +  0 SELL
+Pure_on_Volume hits (BUY): 3
+Recommendations: 2 BUY  +  0 SELL
 
-Top 1 BUY candidates:
+Top 2 BUY candidates:
 ------------------------------------------------------------
-  • PTCIL           (PTC Industries Ltd            )  close ₹24415.00  +2.91%  bias STRONG_BUY
+  • CRAFTSMAN       (Craftsman Automation Ltd      )  close ₹13606.00  +6.81%  bias STRONG_BUY
         → STRONG BUY (tech=STRONG_BUY, signal net +7)
         TRADE PLAN (BUY):
-          - Entry zone (probable): above ₹23683.50
-          - Strict stop-loss:      ₹22774.64
-          - Best stop-loss:        ₹21194.50
-          - Target-3 (150%):       ₹34585.50
-          - Target-4 (161.8%):     ₹36165.64
-          - Target-5 (261.8%):     ₹49556.64
-          - Swing anchor:          low ₹14499.00  ↔  high ₹27890.00
+          - Entry zone (probable): above ₹13217.45
+          - Strict stop-loss:      ₹12701.18
+          - Best stop-loss:        ₹12415.25
+          - Target-3 (150%):       ₹16103.75
+          - Target-4 (161.8%):     ₹16666.08
+          - Target-5 (261.8%):     ₹21431.58
+          - Swing anchor:          low ₹8955.50  ↔  high ₹13721.00
         PROS (signals):
-          - Upper third of 52-week range (74%)
-          - Trading above the 200-day SMA
-          - Volume surge — 5d avg is 2.3× the 30d avg
+          - Trading near 52-week high (98% of range)
+          - +27% over the last month
+          - +93% over the year
+          - Bullish SMA stack (close > 20 > 50 > 200)
           - Volume highest in 3 months (HVQ)
-          - Closed near the day's high (CLV +0.72) — buyers absorbed the volume
+          - Closed near the day's high (CLV +0.79) — buyers absorbed the volume
           - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
-          - Healthy liquidity (~₹69.9cr daily turnover)
-        FUNDAMENTALS (screener.in): MCap ₹ 38,707 Cr. | P/E 275 | ROCE 8.59 % | ROE 7.16 % | DivYield 0.00 % | BookVal ₹ 1,049 | PEG 2.70 (5Y) | PEGY 2.70
+          - Healthy liquidity (~₹68.0cr daily turnover)
+        CONS (signals):
+          - Delivery % falling — recent 35% vs 30d 47% (-12pp distribution)
+        FUNDAMENTALS (screener.in): MCap ₹ 35,586 Cr. | P/E 67.1 | ROCE 13.9 % | ROE 12.5 % | DivYield 0.08 % | BookVal ₹ 2,107 | PEG 2.10 (5Y) | PEGY 2.09
         PROS (screener.in):
           - Company is expected to give good quarter
-          - Company has delivered good profit growth of 102% CAGR over last 5 years
-          - Company's median sales growth is 19.9% of last 10 years
         CONS (screener.in):
-          - Stock is trading at 23.3 times its book value
-          - Though the company is reporting repeated profits, it is not paying out dividend
-          - Promoter holding has decreased over last quarter: -3.26%
-          - Company has a low return on equity of 7.06% over last 3 years.
-          - Company might be capitalizing the interest cost
-          - Company has high debtors of 166 days.
-        https://www.screener.in/company/PTCIL/consolidated/
+          - Company has a low return on equity of 13.2% over last 3 years.
+          - Promoter holding has decreased over last 3 years: -12.6%
+        https://www.screener.in/company/CRAFTSMAN/consolidated/
+
+  • CDSL            (Central Depository Services (I)  close ₹1391.20  -2.98%  bias SELL
+        → HOLD / MIXED (tech=SELL, signal net 2)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹1393.30
+          - Strict stop-loss:      ₹1376.57
+          - Best stop-loss:        ₹1335.05
+          - Target-3 (150%):       ₹1686.95
+          - Target-4 (161.8%):     ₹1728.47
+          - Target-5 (261.8%):     ₹2080.37
+          - Swing anchor:          low ₹1159.10  ↔  high ₹1511.00
+        PROS (signals):
+          - Trading above the 200-day SMA
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹221.2cr daily turnover)
+        CONS (signals):
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 29,076 Cr. | P/E 57.6 | ROCE 32.0 % | ROE 24.5 % | DivYield 0.92 % | BookVal ₹ 94.9 | PEG 3.20 (5Y) | PEGY 3.04
+        PROS (screener.in):
+          - Company has reduced debt.
+          - Company is almost debt free.
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 29.2%
+          - Company has been maintaining a healthy dividend payout of 54.3%
+          - Company's median sales growth is 23.7% of last 10 years
+        CONS (screener.in):
+          - Stock is trading at 14.7 times its book value
+          - Promoter holding is low: 15.0%
+        https://www.screener.in/company/CDSL/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).

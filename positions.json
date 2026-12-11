@@ -7585,7 +7585,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "strategy_version": 1,
     "tranches": [
       {
@@ -17566,7 +17566,7 @@
     "pegy_at_entry": null,
     "peg_source": "",
     "supertrend_active": false,
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "dynamic_sl_source": null
   },
   {
@@ -18026,7 +18026,239 @@
     "pegy_at_entry": 5.28,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "dynamic_sl_source": null
+  },
+  {
+    "symbol": "CRAFTSMAN",
+    "name": "Craftsman Automation Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-11",
+    "suggested_close": 13606.0,
+    "entry": 13217.45,
+    "fill_trigger": 13332.517041696932,
+    "qty": 1,
+    "position_value": 13332.52,
+    "actual_risk_pct": 0.537,
+    "position_pct": 12.414,
+    "risk_pct": 0.75,
+    "stop_pct": 6.041,
+    "stoploss": 12527.047749818412,
+    "original_stoploss": 12527.047749818412,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 12701.183,
+    "swing_low": 8955.5,
+    "swing_high": 13721.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 14137.986333575453
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 14943.455625453973
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 15748.924917332493
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 16666.079
+      },
+      {
+        "name": "T5",
+        "ratio": 2.618,
+        "price": 21431.578999999998
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 22585.960000000003
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 460.2681667877257,
+    "reward_risk": 3.440519689881636,
+    "score_total": 73.4,
+    "score_vol": 14.8,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 20.6,
+    "score_momentum": 4.9,
+    "score_sector": 1.4,
+    "rs_rank_pct": 99.59758551307847,
+    "peg_at_entry": 2.1,
+    "pegy_at_entry": 2.09,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-11"
+  },
+  {
+    "symbol": "CDSL",
+    "name": "Central Depository Services (India) Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-11",
+    "suggested_close": 1391.2,
+    "entry": 1393.3,
+    "fill_trigger": 1403.9952237897528,
+    "qty": 15,
+    "position_value": 21059.93,
+    "actual_risk_pct": 0.749,
+    "position_pct": 14.065,
+    "risk_pct": 0.75,
+    "stop_pct": 5.332,
+    "stoploss": 1329.128657261483,
+    "original_stoploss": 1329.128657261483,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 1376.5742,
+    "swing_low": 1159.1,
+    "swing_high": 1511.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 1478.8617903180225
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 1553.7283568462922
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 1628.5949233745619
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 1728.4742
+      },
+      {
+        "name": "T5",
+        "ratio": 2.618,
+        "price": 2080.3742
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 2309.3920000000003
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 42.78089515901119,
+    "reward_risk": 3.7794544258070557,
+    "score_total": 40.5,
+    "score_vol": 7.4,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 0.0,
+    "score_momentum": 0.0,
+    "score_sector": 1.4,
+    "rs_rank_pct": 45.271629778672036,
+    "peg_at_entry": 3.2,
+    "pegy_at_entry": 3.04,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-11"
   }
 ]
