@@ -3,70 +3,76 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-11 19:32 IST
+NSE bhavcopy analysis — generated 2026-12-14 19:30 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 3
-Recommendations: 2 BUY  +  0 SELL
+Pure_on_Volume hits (BUY): 5
+Recommendations: 1 BUY  +  2 SELL
 
-Top 2 BUY candidates:
+Top 1 BUY candidates:
 ------------------------------------------------------------
-  • CRAFTSMAN       (Craftsman Automation Ltd      )  close ₹13606.00  +6.81%  bias STRONG_BUY
-        → STRONG BUY (tech=STRONG_BUY, signal net +7)
+  • SUNPHARMA       (Sun Pharmaceutical Industries )  close ₹1991.00  +3.32%  bias STRONG_BUY
+        → STRONG BUY (tech=STRONG_BUY, signal net +5)
         TRADE PLAN (BUY):
-          - Entry zone (probable): above ₹13217.45
-          - Strict stop-loss:      ₹12701.18
-          - Best stop-loss:        ₹12415.25
-          - Target-3 (150%):       ₹16103.75
-          - Target-4 (161.8%):     ₹16666.08
-          - Target-5 (261.8%):     ₹21431.58
-          - Swing anchor:          low ₹8955.50  ↔  high ₹13721.00
+          - Entry zone (probable): above ₹1974.74
+          - Strict stop-loss:      ₹1957.08
+          - Best stop-loss:        ₹1921.68
+          - Target-3 (150%):       ₹2210.80
+          - Target-4 (161.8%):     ₹2249.48
+          - Target-5 (261.8%):     ₹2577.28
+          - Swing anchor:          low ₹1719.10  ↔  high ₹2046.90
         PROS (signals):
-          - Trading near 52-week high (98% of range)
-          - +27% over the last month
-          - +93% over the year
-          - Bullish SMA stack (close > 20 > 50 > 200)
+          - Trading near 52-week high (88% of range)
+          - Trading above the 200-day SMA
           - Volume highest in 3 months (HVQ)
           - Closed near the day's high (CLV +0.79) — buyers absorbed the volume
           - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
-          - Healthy liquidity (~₹68.0cr daily turnover)
+          - Healthy liquidity (~₹416.7cr daily turnover)
         CONS (signals):
-          - Delivery % falling — recent 35% vs 30d 47% (-12pp distribution)
-        FUNDAMENTALS (screener.in): MCap ₹ 35,586 Cr. | P/E 67.1 | ROCE 13.9 % | ROE 12.5 % | DivYield 0.08 % | BookVal ₹ 2,107 | PEG 2.10 (5Y) | PEGY 2.09
+          - Delivery % falling — recent 53% vs 30d 59% (-6pp distribution)
+        FUNDAMENTALS (screener.in): MCap ₹ 4,77,708 Cr. | P/E 38.8 | ROCE 20.5 % | ROE 16.0 % | DivYield 0.80 % | BookVal ₹ 372 | PEG 2.28 (5Y) | PEGY 2.18
         PROS (screener.in):
-          - Company is expected to give good quarter
+          - Company is almost debt free.
+          - Company has been maintaining a healthy dividend payout of 34.1%
         CONS (screener.in):
-          - Company has a low return on equity of 13.2% over last 3 years.
-          - Promoter holding has decreased over last 3 years: -12.6%
-        https://www.screener.in/company/CRAFTSMAN/consolidated/
+          - Promoter holding has decreased over last quarter: -1.80%
+          - The company has delivered a poor sales growth of 11.8% over past five years.
+        https://www.screener.in/company/SUNPHARMA/consolidated/
 
-  • CDSL            (Central Depository Services (I)  close ₹1391.20  -2.98%  bias SELL
+Top 2 SELL candidates (high-volume distribution):
+------------------------------------------------------------
+  • GMRAIRPORT      (GMR Airports Ltd              )  close ₹92.93  -3.52%  bias STRONG_SELL
+        → SELL-LEAN (tech=STRONG_SELL, signal net 0)
+        PROS (signals):
+          - Volume surge — 5d avg is 3.0× the 30d avg
+          - Volume highest in 1 year (HVY)
+          - Healthy liquidity (~₹204.3cr daily turnover)
+        CONS (signals):
+          - Lower third of 52-week range (28%)
+          - Trading below the 200-day SMA
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 99,072 Cr. | P/E 166 | ROCE 11.6 % | ROE % | DivYield 0.00 % | BookVal ₹ -2.33 | PEG 10.38 (5Y) | PEGY 10.38
+        CONS (screener.in):
+          - Company has low interest coverage ratio.
+        https://www.screener.in/company/GMRAIRPORT/consolidated/
+
+  • HEROMOTOCO      (Hero MotoCorp Ltd             )  close ₹5257.50  -4.45%  bias SELL
         → HOLD / MIXED (tech=SELL, signal net 2)
-        TRADE PLAN (BUY):
-          - Entry zone (probable): above ₹1393.30
-          - Strict stop-loss:      ₹1376.57
-          - Best stop-loss:        ₹1335.05
-          - Target-3 (150%):       ₹1686.95
-          - Target-4 (161.8%):     ₹1728.47
-          - Target-5 (261.8%):     ₹2080.37
-          - Swing anchor:          low ₹1159.10  ↔  high ₹1511.00
         PROS (signals):
           - Trading above the 200-day SMA
           - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹221.2cr daily turnover)
+          - Healthy liquidity (~₹365.1cr daily turnover)
         CONS (signals):
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 29,076 Cr. | P/E 57.6 | ROCE 32.0 % | ROE 24.5 % | DivYield 0.92 % | BookVal ₹ 94.9 | PEG 3.20 (5Y) | PEGY 3.04
+        FUNDAMENTALS (screener.in): MCap ₹ 1,05,235 Cr. | P/E 17.3 | ROCE 35.2 % | ROE 28.1 % | DivYield 3.52 % | BookVal ₹ 1,170 | PEG 1.08 (5Y) | PEGY 0.89
         PROS (screener.in):
-          - Company has reduced debt.
           - Company is almost debt free.
-          - Company has a good return on equity (ROE) track record: 3 Years ROE 29.2%
-          - Company has been maintaining a healthy dividend payout of 54.3%
-          - Company's median sales growth is 23.7% of last 10 years
+          - Stock is providing a good dividend yield of 3.52%.
+          - Company has been maintaining a healthy dividend payout of 71.5%
+          - Debtor days have improved from 24.5 to 18.0 days.
         CONS (screener.in):
-          - Stock is trading at 14.7 times its book value
-          - Promoter holding is low: 15.0%
-        https://www.screener.in/company/CDSL/consolidated/
+          - The company has delivered a poor sales growth of 8.90% over past five years.
+        https://www.screener.in/company/HEROMOTOCO/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).

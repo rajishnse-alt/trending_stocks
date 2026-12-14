@@ -7577,15 +7577,15 @@
     "hit_targets": [
       "T1"
     ],
-    "status": "open",
+    "status": "closed",
     "fill_date": "2026-06-18",
     "fill_price": 2309.3334,
-    "exit_date": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "days_held": null,
-    "pnl_pct": null,
-    "last_checked": "2026-12-11",
+    "exit_date": "2026-12-14",
+    "exit_price": 2389.45,
+    "exit_reason": "stoploss",
+    "days_held": 179,
+    "pnl_pct": 3.4692522093171974,
+    "last_checked": "2026-12-14",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-14",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-14",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-14",
     "strategy_version": 1,
     "tranches": [
       {
@@ -17566,7 +17566,7 @@
     "pegy_at_entry": null,
     "peg_source": "",
     "supertrend_active": false,
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-14",
     "dynamic_sl_source": null
   },
   {
@@ -18026,7 +18026,7 @@
     "pegy_at_entry": 5.28,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-14",
     "dynamic_sl_source": null
   },
   {
@@ -18079,7 +18079,7 @@
       {
         "name": "MAX",
         "ratio": 0.66,
-        "price": 22585.960000000003
+        "price": 22131.97828921691
       }
     ],
     "hit_targets": [],
@@ -18121,9 +18121,9 @@
         "exit_date": null
       }
     ],
-    "status": "pending",
-    "fill_date": null,
-    "fill_price": null,
+    "status": "open",
+    "fill_date": "2026-12-14",
+    "fill_price": 13332.517041696932,
     "exit_date": null,
     "exit_price": null,
     "exit_reason": null,
@@ -18143,7 +18143,8 @@
     "pegy_at_entry": 2.09,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-14",
+    "dynamic_sl_source": null
   },
   {
     "symbol": "CDSL",
@@ -18195,7 +18196,124 @@
       {
         "name": "MAX",
         "ratio": 0.66,
-        "price": 2309.3920000000003
+        "price": 2330.63207149099
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "open",
+    "fill_date": "2026-12-14",
+    "fill_price": 1403.9952237897528,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 42.78089515901119,
+    "reward_risk": 3.7794544258070557,
+    "score_total": 40.5,
+    "score_vol": 7.4,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 0.0,
+    "score_momentum": 0.0,
+    "score_sector": 1.4,
+    "rs_rank_pct": 45.271629778672036,
+    "peg_at_entry": 3.2,
+    "pegy_at_entry": 3.04,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-14",
+    "dynamic_sl_source": null
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-14",
+    "suggested_close": 1991.0,
+    "entry": 1974.74,
+    "fill_trigger": 1985.3549269288008,
+    "qty": 15,
+    "position_value": 29780.32,
+    "actual_risk_pct": 0.743,
+    "position_pct": 20.039,
+    "risk_pct": 0.75,
+    "stop_pct": 3.743,
+    "stoploss": 1911.050438427195,
+    "original_stoploss": 1911.050438427195,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 1957.0828000000001,
+    "swing_low": 1719.1,
+    "swing_high": 2046.9,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 2059.6594154304066
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 2133.963903932012
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 2208.268392433618
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 2249.4804000000004
+      },
+      {
+        "name": "T5",
+        "ratio": 2.618,
+        "price": 2577.2804000000006
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 3305.0600000000004
       }
     ],
     "hit_targets": [],
@@ -18245,20 +18363,20 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "atr_14_at_entry": 42.78089515901119,
-    "reward_risk": 3.7794544258070557,
-    "score_total": 40.5,
+    "atr_14_at_entry": 42.45970771520324,
+    "reward_risk": 3.03407072193664,
+    "score_total": 65.8,
     "score_vol": 7.4,
     "score_delivery": 0.0,
     "score_trend": 31.7,
-    "score_rs": 0.0,
-    "score_momentum": 0.0,
+    "score_rs": 15.5,
+    "score_momentum": 9.8,
     "score_sector": 1.4,
-    "rs_rank_pct": 45.271629778672036,
-    "peg_at_entry": 3.2,
-    "pegy_at_entry": 3.04,
+    "rs_rank_pct": 75.85513078470825,
+    "peg_at_entry": 2.28,
+    "pegy_at_entry": 2.18,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-14"
   }
 ]
