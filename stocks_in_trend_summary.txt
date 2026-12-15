@@ -3,76 +3,34 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-14 19:30 IST
+NSE bhavcopy analysis — generated 2026-12-15 19:32 IST
 ============================================================
 
 Pure_on_Volume hits (BUY): 5
-Recommendations: 1 BUY  +  2 SELL
+Recommendations: 0 BUY  +  1 SELL
 
-Top 1 BUY candidates:
+Top 1 SELL candidates (high-volume distribution):
 ------------------------------------------------------------
-  • SUNPHARMA       (Sun Pharmaceutical Industries )  close ₹1991.00  +3.32%  bias STRONG_BUY
-        → STRONG BUY (tech=STRONG_BUY, signal net +5)
-        TRADE PLAN (BUY):
-          - Entry zone (probable): above ₹1974.74
-          - Strict stop-loss:      ₹1957.08
-          - Best stop-loss:        ₹1921.68
-          - Target-3 (150%):       ₹2210.80
-          - Target-4 (161.8%):     ₹2249.48
-          - Target-5 (261.8%):     ₹2577.28
-          - Swing anchor:          low ₹1719.10  ↔  high ₹2046.90
+  • PATANJALI       (Patanjali Foods Ltd           )  close ₹329.50  -6.91%  bias SELL
+        → STRONG SELL (tech=SELL, signal net -4)
         PROS (signals):
-          - Trading near 52-week high (88% of range)
-          - Trading above the 200-day SMA
+          - Volume surge — 5d avg is 2.8× the 30d avg
           - Volume highest in 3 months (HVQ)
-          - Closed near the day's high (CLV +0.79) — buyers absorbed the volume
-          - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
-          - Healthy liquidity (~₹416.7cr daily turnover)
+          - Healthy liquidity (~₹167.3cr daily turnover)
         CONS (signals):
-          - Delivery % falling — recent 53% vs 30d 59% (-6pp distribution)
-        FUNDAMENTALS (screener.in): MCap ₹ 4,77,708 Cr. | P/E 38.8 | ROCE 20.5 % | ROE 16.0 % | DivYield 0.80 % | BookVal ₹ 372 | PEG 2.28 (5Y) | PEGY 2.18
-        PROS (screener.in):
-          - Company is almost debt free.
-          - Company has been maintaining a healthy dividend payout of 34.1%
-        CONS (screener.in):
-          - Promoter holding has decreased over last quarter: -1.80%
-          - The company has delivered a poor sales growth of 11.8% over past five years.
-        https://www.screener.in/company/SUNPHARMA/consolidated/
-
-Top 2 SELL candidates (high-volume distribution):
-------------------------------------------------------------
-  • GMRAIRPORT      (GMR Airports Ltd              )  close ₹92.93  -3.52%  bias STRONG_SELL
-        → SELL-LEAN (tech=STRONG_SELL, signal net 0)
-        PROS (signals):
-          - Volume surge — 5d avg is 3.0× the 30d avg
-          - Volume highest in 1 year (HVY)
-          - Healthy liquidity (~₹204.3cr daily turnover)
-        CONS (signals):
-          - Lower third of 52-week range (28%)
+          - Trading near 52-week low (4% of range)
+          - 43% off 52-week high
+          - -22% over the last month
+          - -42% over the year
           - Trading below the 200-day SMA
+          - High volatility (66% annualised)
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 99,072 Cr. | P/E 166 | ROCE 11.6 % | ROE % | DivYield 0.00 % | BookVal ₹ -2.33 | PEG 10.38 (5Y) | PEGY 10.38
+        FUNDAMENTALS (screener.in): MCap ₹ 35,853 Cr. | P/E 17.3 | ROCE 12.1 % | ROE 16.0 % | DivYield 1.52 % | BookVal ₹ 124 | PEG 0.38 (TTM) | PEGY 0.37
         CONS (screener.in):
-          - Company has low interest coverage ratio.
-        https://www.screener.in/company/GMRAIRPORT/consolidated/
-
-  • HEROMOTOCO      (Hero MotoCorp Ltd             )  close ₹5257.50  -4.45%  bias SELL
-        → HOLD / MIXED (tech=SELL, signal net 2)
-        PROS (signals):
-          - Trading above the 200-day SMA
-          - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹365.1cr daily turnover)
-        CONS (signals):
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 1,05,235 Cr. | P/E 17.3 | ROCE 35.2 % | ROE 28.1 % | DivYield 3.52 % | BookVal ₹ 1,170 | PEG 1.08 (5Y) | PEGY 0.89
-        PROS (screener.in):
-          - Company is almost debt free.
-          - Stock is providing a good dividend yield of 3.52%.
-          - Company has been maintaining a healthy dividend payout of 71.5%
-          - Debtor days have improved from 24.5 to 18.0 days.
-        CONS (screener.in):
-          - The company has delivered a poor sales growth of 8.90% over past five years.
-        https://www.screener.in/company/HEROMOTOCO/consolidated/
+          - Stock is trading at 2.67 times its book value
+          - Tax rate seems low
+          - Promoter holding has decreased over last 3 years: -5.57%
+        https://www.screener.in/company/PATANJALI/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
