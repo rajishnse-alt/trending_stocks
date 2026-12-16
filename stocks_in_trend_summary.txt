@@ -3,34 +3,95 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-15 19:32 IST
+NSE bhavcopy analysis — generated 2026-12-16 19:30 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 5
-Recommendations: 0 BUY  +  1 SELL
+Pure_on_Volume hits (BUY): 6
+Recommendations: 2 BUY  +  1 SELL
+
+Top 2 BUY candidates:
+------------------------------------------------------------
+  • CHOICEIN        (Choice International Ltd      )  close ₹789.85  +1.51%  bias BUY
+        → STRONG BUY (tech=BUY, signal net +5)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹791.05
+          - Strict stop-loss:      ₹776.05
+          - Best stop-loss:        ₹745.20
+          - Target-3 (150%):       ₹997.10
+          - Target-4 (161.8%):     ₹1030.80
+          - Target-5 (261.8%):     ₹1316.40
+          - Swing anchor:          low ₹568.70  ↔  high ₹854.30
+        PROS (signals):
+          - Upper third of 52-week range (76%)
+          - Bullish SMA stack (close > 20 > 50 > 200)
+          - Low volatility (15% annualised) with uptrend
+          - Volume highest in 3 months (HVQ)
+          - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
+          - Healthy liquidity (~₹51.6cr daily turnover)
+        CONS (signals):
+          - Delivery % falling — recent 17% vs 30d 24% (-7pp distribution)
+        FUNDAMENTALS (screener.in): MCap ₹ 17,636 Cr. | P/E 73.6 | ROCE 17.9 % | ROE 16.1 % | DivYield 0.00 % | BookVal ₹ 81.0 | PEG 1.10 (5Y) | PEGY 1.10
+        PROS (screener.in):
+          - Company is expected to give good quarter
+          - Company has delivered good profit growth of 67.0% CAGR over last 5 years
+          - Company's median sales growth is 22.7% of last 10 years
+        CONS (screener.in):
+          - Stock is trading at 9.75 times its book value
+          - Though the company is reporting repeated profits, it is not paying out dividend
+          - Debtor days have increased from 113 to 140 days.
+          - Working capital days have increased from 259 days to 387 days
+        https://www.screener.in/company/CHOICEIN/consolidated/
+
+  • MAHABANK        (Bank of Maharashtra           )  close ₹94.85  -9.03%  bias SELL
+        → BUY-LEAN (tech=SELL, signal net +3)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹97.65
+          - Strict stop-loss:      ₹94.27
+          - Best stop-loss:        ₹90.16
+          - Target-3 (150%):       ₹124.96
+          - Target-4 (161.8%):     ₹129.06
+          - Target-5 (261.8%):     ₹163.85
+          - Swing anchor:          low ₹72.77  ↔  high ₹107.56
+        PROS (signals):
+          - Upper third of 52-week range (76%)
+          - +65% over the year
+          - Trading above the 200-day SMA
+          - Volume highest in 1 year (HVY)
+          - Healthy liquidity (~₹225.0cr daily turnover)
+        CONS (signals):
+          - Delivery % falling — recent 33% vs 30d 40% (-8pp distribution)
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 72,954 Cr. | P/E 9.12 | ROCE 6.03 % | ROE 22.6 % | DivYield 2.32 % | BookVal ₹ 48.6 | PEG 0.14 (5Y) | PEGY 0.14
+        PROS (screener.in):
+          - Company has delivered good profit growth of 65.2% CAGR over last 5 years
+          - Company has been maintaining a healthy dividend payout of 19.4%
+        CONS (screener.in):
+          - Company has low interest coverage ratio.
+          - Tax rate seems low
+          - Contingent liabilities of Rs.50,756 Cr.
+          - Company might be capitalizing the interest cost
+        https://www.screener.in/company/MAHABANK/consolidated/
 
 Top 1 SELL candidates (high-volume distribution):
 ------------------------------------------------------------
-  • PATANJALI       (Patanjali Foods Ltd           )  close ₹329.50  -6.91%  bias SELL
-        → STRONG SELL (tech=SELL, signal net -4)
+  • MOTHERSON       (Samvardhana Motherson Internat)  close ₹168.37  -0.37%  bias SELL
+        → BUY-LEAN (tech=SELL, signal net +3)
         PROS (signals):
-          - Volume surge — 5d avg is 2.8× the 30d avg
+          - Trading near 52-week high (91% of range)
+          - Bullish SMA stack (close > 20 > 50 > 200)
           - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹167.3cr daily turnover)
+          - Healthy liquidity (~₹306.2cr daily turnover)
         CONS (signals):
-          - Trading near 52-week low (4% of range)
-          - 43% off 52-week high
-          - -22% over the last month
-          - -42% over the year
-          - Trading below the 200-day SMA
-          - High volatility (66% annualised)
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 35,853 Cr. | P/E 17.3 | ROCE 12.1 % | ROE 16.0 % | DivYield 1.52 % | BookVal ₹ 124 | PEG 0.38 (TTM) | PEGY 0.37
+        FUNDAMENTALS (screener.in): MCap ₹ 1,79,443 Cr. | P/E 36.7 | ROCE 13.4 % | ROE 11.2 % | DivYield 0.36 % | BookVal ₹ 43.0 | PEG 1.15 (5Y) | PEGY 1.13
+        PROS (screener.in):
+          - Company has delivered good profit growth of 31.9% CAGR over last 5 years
+          - Company has been maintaining a healthy dividend payout of 17.4%
         CONS (screener.in):
-          - Stock is trading at 2.67 times its book value
-          - Tax rate seems low
-          - Promoter holding has decreased over last 3 years: -5.57%
-        https://www.screener.in/company/PATANJALI/consolidated/
+          - Stock is trading at 3.92 times its book value
+          - Company has a low return on equity of 11.7% over last 3 years.
+          - Promoter holding has decreased over last 3 years: -16.2%
+        https://www.screener.in/company/MOTHERSON/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
