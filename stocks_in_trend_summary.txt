@@ -3,151 +3,111 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-18 19:31 IST
+NSE bhavcopy analysis — generated 2026-12-21 19:31 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 8
-Recommendations: 0 BUY  +  7 SELL
+Pure_on_Volume hits (BUY): 3
+Recommendations: 2 BUY  +  2 SELL
 
-Top 7 SELL candidates (high-volume distribution):
+Top 2 BUY candidates:
 ------------------------------------------------------------
-  • WAAREEENER      (Waaree Energies Ltd           )  close ₹2119.00  -8.28%  bias STRONG_SELL
-        → STRONG SELL (tech=STRONG_SELL, signal net -4)
+  • HAL             (Hindustan Aeronautics Ltd     )  close ₹5762.50  +3.61%  bias NEUTRAL
+        → STRONG BUY (tech=NEUTRAL, signal net +6)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹5849.35
+          - Strict stop-loss:      ₹5696.00
+          - Best stop-loss:        ₹5221.58
+          - Target-3 (150%):       ₹6804.45
+          - Target-4 (161.8%):     ₹7066.04
+          - Target-5 (261.8%):     ₹9282.94
+          - Swing anchor:          low ₹3479.10  ↔  high ₹5696.00
         PROS (signals):
-          - Volume surge — 5d avg is 2.1× the 30d avg
+          - Trading near 52-week high (92% of range)
+          - +21% over the last month
+          - Bullish SMA stack (close > 20 > 50 > 200)
           - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹176.3cr daily turnover)
-        CONS (signals):
-          - Trading near 52-week low (2% of range)
-          - 40% off 52-week high
-          - -29% over the year
-          - Bearish SMA stack (close < 20 < 50 < 200)
-          - 6-day losing streak
-          - Closed near the day's low (CLV -0.71) — sellers dumped into the volume
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 60,953 Cr. | P/E 15.6 | ROCE 38.4 % | ROE 32.5 % | DivYield 0.19 % | BookVal ₹ 557 | PEG 0.11 (5Y) | PEGY 0.11
-        PROS (screener.in):
-          - Company is expected to give good quarter
-          - Company has delivered good profit growth of 143% CAGR over last 5 years
-          - Company has a good return on equity (ROE) track record: 3 Years ROE 31.0%
-        https://www.screener.in/company/WAAREEENER/consolidated/
-
-  • RADICO          (Radico Khaitan Ltd            )  close ₹4270.00  -3.45%  bias STRONG_SELL
-        → HOLD / MIXED (tech=STRONG_SELL, signal net 3)
-        PROS (signals):
-          - Upper third of 52-week range (77%)
-          - Trading above the 200-day SMA
-          - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹189.8cr daily turnover)
-        CONS (signals):
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 57,213 Cr. | P/E 71.2 | ROCE 24.2 % | ROE 20.3 % | DivYield 0.21 % | BookVal ₹ 274 | PEG 4.19 (5Y) | PEGY 4.14
+          - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
+          - Healthy liquidity (~₹553.7cr daily turnover)
+        FUNDAMENTALS (screener.in): MCap ₹ 3,85,382 Cr. | P/E 40.2 | ROCE 32.0 % | ROE 24.0 % | DivYield 0.78 % | BookVal ₹ 658 | PEG 1.75 (5Y) | PEGY 1.69
         PROS (screener.in):
           - Company has reduced debt.
+          - Company is almost debt free.
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 26.0%
+          - Company has been maintaining a healthy dividend payout of 31.9%
         CONS (screener.in):
-          - Stock is trading at 15.6 times its book value
-        https://www.screener.in/company/RADICO/consolidated/
+          - Stock is trading at 8.76 times its book value
+          - The company has delivered a poor sales growth of 7.78% over past five years.
+          - Earnings include an other income of Rs.4,087 Cr.
+          - Working capital days have increased from 153 days to 301 days
+        https://www.screener.in/company/HAL/consolidated/
 
-  • VAML            (Vedanta Aluminium Metal Ltd   )  close ₹349.15  -4.34%  bias SELL
-        → SELL-LEAN (tech=SELL, signal net -1)
+  • NH              (Narayana Hrudayalaya Ltd      )  close ₹1977.50  -6.54%  bias SELL
+        → BUY-LEAN (tech=SELL, signal net +4)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹1945.45
+          - Strict stop-loss:      ₹1939.34
+          - Best stop-loss:        ₹1878.90
+          - Target-3 (150%):       ₹2391.10
+          - Target-4 (161.8%):     ₹2451.54
+          - Target-5 (261.8%):     ₹2963.74
+          - Swing anchor:          low ₹1622.80  ↔  high ₹2135.00
         PROS (signals):
-          - Volume surge — 5d avg is 2.5× the 30d avg
-          - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹294.1cr daily turnover)
+          - Upper third of 52-week range (71%)
+          - Trading above the 200-day SMA
+          - Volume surge — 5d avg is 2.4× the 30d avg
+          - Volume highest in 1 year (HVY)
+          - Healthy liquidity (~₹47.8cr daily turnover)
         CONS (signals):
-          - Trading near 52-week low (7% of range)
-          - 35% off 52-week high
-          - Trading below the 200-day SMA
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 1,36,531 Cr. | P/E 9.12 | ROCE % | ROE 88.8 % | DivYield 2.29 % | BookVal ₹ 59.0
-        CONS (screener.in):
-          - Stock is trading at 5.92 times its book value
-        https://www.screener.in/company/VAML/consolidated/
-
-  • LLOYDSME        (Lloyds Metals & Energy Ltd    )  close ₹1557.50  -1.12%  bias SELL
-        → HOLD / MIXED (tech=SELL, signal net 0)
-        PROS (signals):
-          - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹67.4cr daily turnover)
-        CONS (signals):
-          - Trading below the 200-day SMA
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 87,695 Cr. | P/E 16.7 | ROCE 27.3 % | ROE 36.6 % | DivYield 0.06 % | BookVal ₹ 288 | PEG 0.02 (5Y) | PEGY 0.02
+        FUNDAMENTALS (screener.in): MCap ₹ 40,412 Cr. | P/E 44.7 | ROCE 15.5 % | ROE 20.5 % | DivYield 0.23 % | BookVal ₹ 245 | PEG 0.29 (5Y) | PEGY 0.29
         PROS (screener.in):
           - Company is expected to give good quarter
-          - Company has delivered good profit growth of 679% CAGR over last 5 years
-          - Company has a good return on equity (ROE) track record: 3 Years ROE 37.7%
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 24.5%
         CONS (screener.in):
-          - Company might be capitalizing the interest cost
-          - Promoter holding has decreased over last 3 years: -4.14%
-        https://www.screener.in/company/LLOYDSME/consolidated/
+          - Stock is trading at 8.08 times its book value
+        https://www.screener.in/company/NH/consolidated/
 
-  • TRENT           (Trent Ltd                     )  close ₹3195.90  -0.78%  bias SELL
-        → HOLD / MIXED (tech=SELL, signal net 2)
+Top 2 SELL candidates (high-volume distribution):
+------------------------------------------------------------
+  • CUB             (City Union Bank Ltd           )  close ₹193.00  -7.66%  bias SELL
+        → STRONG SELL (tech=SELL, signal net -4)
         PROS (signals):
-          - Volume surge — 5d avg is 2.4× the 30d avg
-          - Delivery % rising — recent 57% vs 30d 51% (+6pp accumulation)
           - Volume highest in 1 year (HVY)
-          - Healthy liquidity (~₹371.6cr daily turnover)
+          - Healthy liquidity (~₹100.8cr daily turnover)
         CONS (signals):
-          - Trading below the 200-day SMA
-          - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 1,70,416 Cr. | P/E 89.0 | ROCE 28.3 % | ROE 27.7 % | DivYield 0.13 % | BookVal ₹ 146 | PEG 1.29 (5Y) | PEGY 1.29
-        PROS (screener.in):
-          - Company has delivered good profit growth of 68.7% CAGR over last 5 years
-          - Company has a good return on equity (ROE) track record: 3 Years ROE 28.6%
-          - Company's median sales growth is 27.2% of last 10 years
-        CONS (screener.in):
-          - Stock is trading at 21.9 times its book value
-        https://www.screener.in/company/TRENT/consolidated/
-
-  • PREMIERENE      (Premier Energies Ltd          )  close ₹730.00  -7.22%  bias SELL
-        → SELL-LEAN (tech=SELL, signal net -1)
-        PROS (signals):
-          - Volume surge — 5d avg is 3.0× the 30d avg
-          - Volume highest in 1 year (HVY)
-          - Healthy liquidity (~₹114.2cr daily turnover)
-        CONS (signals):
-          - Trading near 52-week low (14% of range)
-          - 36% off 52-week high
+          - Trading near 52-week low (4% of range)
+          - 40% off 52-week high
+          - -18% over the last month
+          - -29% over the year
           - Bearish SMA stack (close < 20 < 50 < 200)
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 33,138 Cr. | P/E 18.7 | ROCE 32.7 % | ROE 41.5 % | DivYield 0.14 % | BookVal ₹ 114 | PEG 0.14 (5Y) | PEGY 0.14
-        PROS (screener.in):
-          - Company is expected to give good quarter
-          - Company has delivered good profit growth of 132% CAGR over last 5 years
-          - Company has a good return on equity (ROE) track record: 3 Years ROE 45.3%
-        CONS (screener.in):
-          - Company might be capitalizing the interest cost
-        https://www.screener.in/company/PREMIERENE/consolidated/
+        FUNDAMENTALS (screener.in): MCap ₹ Cr. | ROCE % | ROE % | DivYield % | BookVal ₹
+        https://www.screener.in/company/CUB/consolidated/
 
-  • CHOICEIN        (Choice International Ltd      )  close ₹390.75  -49.47%  bias SELL
-        → STRONG SELL (tech=SELL, signal net -6)
+  • ADANIENT        (Adani Enterprises Ltd         )  close ₹2265.80  -5.03%  bias SELL
+        → SELL-LEAN (tech=SELL, signal net -1)
         PROS (signals):
-          - Volume surge — 5d avg is 2.0× the 30d avg
-          - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹27.0cr daily turnover)
+          - Volume surge — 5d avg is 4.1× the 30d avg
+          - Delivery % rising — recent 45% vs 30d 38% (+7pp accumulation)
+          - Volume highest in 4 years (HVE) — strongest possible breakout signal
+          - Healthy liquidity (~₹694.6cr daily turnover)
         CONS (signals):
-          - Trading near 52-week low (2% of range)
-          - 55% off 52-week high
-          - -45% over the last month
-          - -46% over the last 3 months
-          - -50% over the year
-          - Trading below the 200-day SMA
-          - High volatility (173% annualised)
-          - Delivery % falling — recent 19% vs 30d 25% (-5pp distribution)
+          - 30% off 52-week high
+          - -16% over the last month
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - 10-day losing streak
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 17,449 Cr. | P/E 72.8 | ROCE 17.9 % | ROE 16.1 % | DivYield 0.00 % | BookVal ₹ 40.5 | PEG 1.09 (5Y) | PEGY 1.09
+        FUNDAMENTALS (screener.in): MCap ₹ 3,06,660 Cr. | P/E 95.4 | ROCE 5.80 % | ROE 4.48 % | DivYield 0.06 % | BookVal ₹ 724 | PEG 4.34 (5Y) | PEGY 4.32
         PROS (screener.in):
           - Company is expected to give good quarter
-          - Company has delivered good profit growth of 67.0% CAGR over last 5 years
-          - Company's median sales growth is 22.7% of last 10 years
         CONS (screener.in):
-          - Stock is trading at 9.65 times its book value
-          - Though the company is reporting repeated profits, it is not paying out dividend
-          - Debtor days have increased from 113 to 140 days.
-          - Working capital days have increased from 259 days to 387 days
-        https://www.screener.in/company/CHOICEIN/consolidated/
+          - Stock is trading at 3.13 times its book value
+          - Company has low interest coverage ratio.
+          - Promoter holding has decreased over last quarter: -2.87%
+          - Company has a low return on equity of 7.31% over last 3 years.
+          - Earnings include an other income of Rs.5,821 Cr.
+          - Dividend payout has been low at 2.83% of profits over last 3 years
+        https://www.screener.in/company/ADANIENT/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).

@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-21",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-21",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-21",
     "strategy_version": 1,
     "tranches": [
       {
@@ -17511,47 +17511,47 @@
         "name": "T1",
         "qty_pct": 25,
         "trigger": "T1",
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1739.4909480347603,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-21"
       },
       {
         "name": "T2",
         "qty_pct": 25,
         "trigger": "T2",
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1739.4909480347603,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-21"
       },
       {
         "name": "T3",
         "qty_pct": 30,
         "trigger": "T3",
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1739.4909480347603,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-21"
       },
       {
         "name": "TRAIL",
         "qty_pct": 20,
         "trigger": null,
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1739.4909480347603,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-21"
       }
     ],
-    "status": "open",
+    "status": "closed",
     "fill_date": "2026-11-27",
     "fill_price": 1783.2856082111218,
-    "exit_date": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "days_held": null,
-    "pnl_pct": null,
+    "exit_date": "2026-12-21",
+    "exit_price": 1739.4909480347603,
+    "exit_reason": "stoploss",
+    "days_held": 24,
+    "pnl_pct": -2.456,
     "atr_14_at_entry": 56.782432844487815,
     "reward_risk": 3.206871017023537,
     "score_total": 86.2,
@@ -17566,7 +17566,7 @@
     "pegy_at_entry": null,
     "peg_source": "",
     "supertrend_active": false,
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-21",
     "dynamic_sl_source": null
   },
   {
@@ -18260,7 +18260,7 @@
     "pegy_at_entry": 3.04,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-21",
     "dynamic_sl_source": null
   },
   {
@@ -18491,7 +18491,7 @@
     "pegy_at_entry": 1.1,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-21",
     "dynamic_sl_source": null
   },
   {
@@ -18603,7 +18603,239 @@
     "pegy_at_entry": 0.14,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-21",
     "dynamic_sl_source": null
+  },
+  {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-21",
+    "suggested_close": 5762.5,
+    "entry": 5849.35,
+    "fill_trigger": 5887.727625753478,
+    "qty": 4,
+    "position_value": 23550.91,
+    "actual_risk_pct": 0.716,
+    "position_pct": 16.437,
+    "risk_pct": 0.75,
+    "stop_pct": 4.563,
+    "stoploss": 5619.084245479135,
+    "original_stoploss": 5619.084245479135,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 5696.0,
+    "swing_low": 3479.1,
+    "swing_high": 5696.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 6156.371006027821
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 6425.014386302164
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 6693.657766576507
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 7066.0442
+      },
+      {
+        "name": "T5",
+        "ratio": 2.618,
+        "price": 9282.9442
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 9565.75
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 153.51050301391055,
+    "reward_risk": 3.412413785555969,
+    "score_total": 73.4,
+    "score_vol": 14.8,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 20.6,
+    "score_momentum": 4.9,
+    "score_sector": 1.4,
+    "rs_rank_pct": 97.78672032193158,
+    "peg_at_entry": 1.75,
+    "pegy_at_entry": 1.69,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-21"
+  },
+  {
+    "symbol": "NH",
+    "name": "Narayana Hrudayalaya Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-21",
+    "suggested_close": 1977.5,
+    "entry": 1945.45,
+    "fill_trigger": 1962.3514332476132,
+    "qty": 9,
+    "position_value": 17661.16,
+    "actual_risk_pct": 0.71,
+    "position_pct": 12.44,
+    "risk_pct": 0.75,
+    "stop_pct": 6.029,
+    "stoploss": 1844.0414005143216,
+    "original_stoploss": 1844.0414005143216,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 1939.3396,
+    "swing_low": 1622.8,
+    "swing_high": 2135.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 2080.6614659809047
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 2198.971498714196
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 2317.281531447488
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 2451.5396
+      },
+      {
+        "name": "T5",
+        "ratio": 2.618,
+        "price": 2963.7396
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 3282.65
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 67.60573299045231,
+    "reward_risk": 3.623940902112016,
+    "score_total": 63.4,
+    "score_vol": 14.8,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 15.5,
+    "score_momentum": 0.0,
+    "score_sector": 1.4,
+    "rs_rank_pct": 77.66599597585513,
+    "peg_at_entry": 0.29,
+    "pegy_at_entry": 0.29,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-21"
   }
 ]
