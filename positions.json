@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-28",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-28",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-28",
     "strategy_version": 1,
     "tranches": [
       {
@@ -18205,47 +18205,47 @@
         "name": "T1",
         "qty_pct": 25,
         "trigger": "T1",
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1375.3330270508343,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-22"
       },
       {
         "name": "T2",
         "qty_pct": 25,
         "trigger": "T2",
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1375.3330270508343,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-22"
       },
       {
         "name": "T3",
         "qty_pct": 30,
         "trigger": "T3",
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1375.3330270508343,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-22"
       },
       {
         "name": "TRAIL",
         "qty_pct": 20,
         "trigger": null,
-        "status": "open",
-        "exit_price": null,
-        "exit_reason": null,
-        "exit_date": null
+        "status": "exited",
+        "exit_price": 1375.3330270508343,
+        "exit_reason": "stoploss",
+        "exit_date": "2026-12-22"
       }
     ],
-    "status": "open",
+    "status": "closed",
     "fill_date": "2026-12-14",
     "fill_price": 1403.9952237897528,
-    "exit_date": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "days_held": null,
-    "pnl_pct": null,
+    "exit_date": "2026-12-22",
+    "exit_price": 1375.3330270508343,
+    "exit_reason": "stoploss",
+    "days_held": 8,
+    "pnl_pct": -2.041,
     "atr_14_at_entry": 42.78089515901119,
     "reward_risk": 3.7794544258070557,
     "score_total": 40.5,
@@ -18260,7 +18260,7 @@
     "pegy_at_entry": 3.04,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "dynamic_sl_source": null
   },
   {
@@ -18491,7 +18491,7 @@
     "pegy_at_entry": 1.1,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-28",
     "dynamic_sl_source": null
   },
   {
@@ -18581,12 +18581,12 @@
         "exit_date": null
       }
     ],
-    "status": "pending",
+    "status": "expired",
     "fill_date": null,
     "fill_price": null,
     "exit_date": null,
     "exit_price": null,
-    "exit_reason": null,
+    "exit_reason": "unconfirmed",
     "days_held": null,
     "pnl_pct": null,
     "atr_14_at_entry": 4.236192686437388,
@@ -18603,7 +18603,7 @@
     "pegy_at_entry": 0.14,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "dynamic_sl_source": null
   },
   {
@@ -18720,7 +18720,8 @@
     "pegy_at_entry": 1.69,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28",
+    "dynamic_sl_source": null
   },
   {
     "symbol": "NH",
@@ -18737,9 +18738,9 @@
     "position_pct": 12.44,
     "risk_pct": 0.75,
     "stop_pct": 6.029,
-    "stoploss": 1844.0414005143216,
+    "stoploss": 1919.446759085264,
     "original_stoploss": 1844.0414005143216,
-    "stoploss_source": "dynamic_atr",
+    "stoploss_source": "atr_trail",
     "strict_stoploss": 1939.3396,
     "swing_low": 1622.8,
     "swing_high": 2135.0,
@@ -18772,7 +18773,7 @@
       {
         "name": "MAX",
         "ratio": 0.66,
-        "price": 3282.65
+        "price": 3257.503379191038
       }
     ],
     "hit_targets": [],
@@ -18814,9 +18815,9 @@
         "exit_date": null
       }
     ],
-    "status": "pending",
-    "fill_date": null,
-    "fill_price": null,
+    "status": "open",
+    "fill_date": "2026-12-22",
+    "fill_price": 1962.3514332476132,
     "exit_date": null,
     "exit_price": null,
     "exit_reason": null,
@@ -18836,6 +18837,7 @@
     "pegy_at_entry": 0.29,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28",
+    "dynamic_sl_source": null
   }
 ]
