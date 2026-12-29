@@ -3,10 +3,59 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-28 19:32 IST
+NSE bhavcopy analysis — generated 2026-12-29 19:32 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 3
+Pure_on_Volume hits (BUY): 5
+Recommendations: 0 BUY  +  2 SELL
+
+Top 2 SELL candidates (high-volume distribution):
+------------------------------------------------------------
+  • AMBUJACEM       (Ambuja Cements Ltd            )  close ₹327.10  -1.39%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -4)
+        PROS (signals):
+          - Volume surge — 5d avg is 2.2× the 30d avg
+          - Volume highest in 1 year (HVY)
+          - Healthy liquidity (~₹128.4cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (5% of range)
+          - 43% off 52-week high
+          - -15% over the last month
+          - -40% over the year
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - Delivery % falling — recent 37% vs 30d 46% (-9pp distribution)
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 81,278 Cr. | P/E 26.9 | ROCE 5.61 % | ROE 8.85 % | DivYield 0.61 % | BookVal ₹ 240 | PEG 1.79 (5Y) | PEGY 1.72
+        PROS (screener.in):
+          - Company is almost debt free.
+        CONS (screener.in):
+          - The company has delivered a poor sales growth of 10.6% over past five years.
+          - Tax rate seems low
+          - Company has a low return on equity of 9.00% over last 3 years.
+        https://www.screener.in/company/AMBUJACEM/consolidated/
+
+  • EIDPARRY        (EID Parry (India) Ltd         )  close ₹614.60  -0.22%  bias SELL
+        → SELL-LEAN (tech=SELL, signal net -2)
+        PROS (signals):
+          - Delivery % rising — recent 66% vs 30d 55% (+10pp accumulation)
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹15.5cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (4% of range)
+          - 43% off 52-week high
+          - -41% over the year
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 10,937 Cr. | P/E 17.1 | ROCE 17.0 % | ROE 7.85 % | DivYield 0.00 % | BookVal ₹ 514 | PEG 2.44 (5Y) | PEGY 2.44
+        PROS (screener.in):
+          - Stock is trading at 1.20 times its book value
+        CONS (screener.in):
+          - Though the company is reporting repeated profits, it is not paying out dividend
+          - Company has a low return on equity of 9.49% over last 3 years.
+          - Dividend payout has been low at 2.63% of profits over last 3 years
+          - Promoter holding has decreased over last 3 years: -3.24%
+        https://www.screener.in/company/EIDPARRY/consolidated/
+
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
   PROS / CONS (signals)   = derived from price/volume panel data (52-w position, SMA stack, returns, volatility, delivery & volume trend, CLV).
