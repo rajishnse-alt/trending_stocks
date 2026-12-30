@@ -3,58 +3,332 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-29 19:32 IST
+NSE bhavcopy analysis — generated 2026-12-30 19:30 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 5
-Recommendations: 0 BUY  +  2 SELL
+Pure_on_Volume hits (BUY): 8
+Recommendations: 5 BUY  +  9 SELL
 
-Top 2 SELL candidates (high-volume distribution):
+Top 5 BUY candidates:
 ------------------------------------------------------------
-  • AMBUJACEM       (Ambuja Cements Ltd            )  close ₹327.10  -1.39%  bias STRONG_SELL
-        → STRONG SELL (tech=STRONG_SELL, signal net -4)
+  • FLUOROCHEM      (Gujarat Fluorochemicals Ltd   )  close ₹5605.50  +6.69%  bias STRONG_BUY
+        → STRONG BUY (tech=STRONG_BUY, signal net +8)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹5471.48
+          - Strict stop-loss:      ₹5143.65
+          - Best stop-loss:        ₹4973.65
+          - Target-3 (150%):       ₹7166.70
+          - Target-4 (161.8%):     ₹7501.04
+          - Target-5 (261.8%):     ₹10334.44
+          - Swing anchor:          low ₹2916.60  ↔  high ₹5750.00
         PROS (signals):
-          - Volume surge — 5d avg is 2.2× the 30d avg
+          - Trading near 52-week high (95% of range)
+          - +59% over the year
+          - Bullish SMA stack (close > 20 > 50 > 200)
+          - Volume surge — 5d avg is 2.1× the 30d avg
           - Volume highest in 1 year (HVY)
-          - Healthy liquidity (~₹128.4cr daily turnover)
+          - Closed near the day's high (CLV +0.72) — buyers absorbed the volume
+          - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
+          - Healthy liquidity (~₹92.7cr daily turnover)
+        FUNDAMENTALS (screener.in): MCap ₹ 61,576 Cr. | P/E 90.3 | ROCE 9.64 % | ROE 7.82 % | DivYield 0.05 % | BookVal ₹ 764 | PEG 2.51 (5Y) | PEGY 2.50
+        CONS (screener.in):
+          - Stock is trading at 7.34 times its book value
+          - Company has a low return on equity of 7.94% over last 3 years.
+          - Company might be capitalizing the interest cost
+          - Dividend payout has been low at 6.44% of profits over last 3 years
+        https://www.screener.in/company/FLUOROCHEM/consolidated/
+
+  • SANSERA         (Sansera Engineering Ltd       )  close ₹5511.50  +4.66%  bias BUY
+        → STRONG BUY (tech=BUY, signal net +6)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹5444.05
+          - Strict stop-loss:      ₹5067.44
+          - Best stop-loss:        ₹4915.04
+          - Target-3 (150%):       ₹6881.00
+          - Target-4 (161.8%):     ₹7180.72
+          - Target-5 (261.8%):     ₹9720.72
+          - Swing anchor:          low ₹3071.00  ↔  high ₹5611.00
+        PROS (signals):
+          - Trading near 52-week high (98% of range)
+          - +228% over the year
+          - Bullish SMA stack (close > 20 > 50 > 200)
+          - Volume highest in 3 months (HVQ)
+          - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
+          - Healthy liquidity (~₹130.3cr daily turnover)
+        FUNDAMENTALS (screener.in): MCap ₹ 34,418 Cr. | P/E 84.2 | ROCE 14.5 % | ROE 11.8 % | DivYield 0.07 % | BookVal ₹ 524 | PEG 3.24 (5Y) | PEGY 3.23
+        PROS (screener.in):
+          - Company is expected to give good quarter
+          - Company has delivered good profit growth of 26.2% CAGR over last 5 years
+        CONS (screener.in):
+          - Stock is trading at 10.5 times its book value
+          - Company has a low return on equity of 12.1% over last 3 years.
+          - Promoter holding has decreased over last 3 years: -6.19%
+        https://www.screener.in/company/SANSERA/consolidated/
+
+  • PHOENIXLTD      (Phoenix Mills Ltd             )  close ₹2402.30  +1.67%  bias BUY
+        → STRONG BUY (tech=BUY, signal net +5)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹2419.37
+          - Strict stop-loss:      ₹2329.49
+          - Best stop-loss:        ₹2263.55
+          - Target-3 (150%):       ₹3114.25
+          - Target-4 (161.8%):     ₹3243.94
+          - Target-5 (261.8%):     ₹4343.04
+          - Swing anchor:          low ₹1465.60  ↔  high ₹2564.70
+        PROS (signals):
+          - Trading near 52-week high (85% of range)
+          - Bullish SMA stack (close > 20 > 50 > 200)
+          - Volume highest in 1 year (HVY)
+          - Passes the  Pure_on_Volume screen (HV + liquidity + price up)
+          - Healthy liquidity (~₹168.2cr daily turnover)
+        FUNDAMENTALS (screener.in): MCap ₹ 85,931 Cr. | P/E 65.2 | ROCE 12.4 % | ROE 11.0 % | DivYield 0.10 % | BookVal ₹ 254 | PEG 0.80 (5Y) | PEGY 0.80
+        CONS (screener.in):
+          - Stock is trading at 9.44 times its book value
+          - Company has a low return on equity of 10.7% over last 3 years.
+          - Dividend payout has been low at 8.17% of profits over last 3 years
+        https://www.screener.in/company/PHOENIXLTD/consolidated/
+
+  • AUROPHARMA      (Aurobindo Pharma Ltd          )  close ₹1948.00  -0.11%  bias NEUTRAL
+        → STRONG BUY (tech=NEUTRAL, signal net +7)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹1939.85
+          - Strict stop-loss:      ₹1770.85
+          - Best stop-loss:        ₹1712.77
+          - Target-3 (150%):       ₹2462.00
+          - Target-4 (161.8%):     ₹2576.22
+          - Target-5 (261.8%):     ₹3544.22
+          - Swing anchor:          low ₹1010.00  ↔  high ₹1978.00
+        PROS (signals):
+          - Trading near 52-week high (97% of range)
+          - +64% over the year
+          - Bullish SMA stack (close > 20 > 50 > 200)
+          - Low volatility (20% annualised) with uptrend
+          - Volume highest in 3 months (HVQ)
+          - Closed near the day's high (CLV +0.70) — buyers absorbed the volume
+          - Healthy liquidity (~₹248.0cr daily turnover)
+        FUNDAMENTALS (screener.in): MCap ₹ 1,12,084 Cr. | P/E 27.6 | ROCE 12.9 % | ROE 10.1 % | DivYield 0.36 % | BookVal ₹ 685 | PEG 27.60 (5Y) | PEGY 20.29
+        CONS (screener.in):
+          - Stock is trading at 2.84 times its book value
+          - The company has delivered a poor sales growth of 6.32% over past five years.
+          - Company has a low return on equity of 10.8% over last 3 years.
+          - Company might be capitalizing the interest cost
+        https://www.screener.in/company/AUROPHARMA/consolidated/
+
+  • LAURUSLABS      (Laurus Labs Ltd               )  close ₹2631.30  -8.37%  bias STRONG_SELL
+        → BUY-LEAN (tech=STRONG_SELL, signal net +4)
+        TRADE PLAN (BUY):
+          - Entry zone (probable): above ₹2729.93
+          - Strict stop-loss:      ₹2613.92
+          - Best stop-loss:        ₹2524.93
+          - Target-3 (150%):       ₹3672.85
+          - Target-4 (161.8%):     ₹3847.86
+          - Target-5 (261.8%):     ₹5330.96
+          - Swing anchor:          low ₹1448.20  ↔  high ₹2931.30
+        PROS (signals):
+          - Trading near 52-week high (85% of range)
+          - +31% over the last 3 months
+          - +162% over the year
+          - Trading above the 200-day SMA
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹705.1cr daily turnover)
         CONS (signals):
-          - Trading near 52-week low (5% of range)
-          - 43% off 52-week high
-          - -15% over the last month
-          - -40% over the year
-          - Bearish SMA stack (close < 20 < 50 < 200)
-          - Delivery % falling — recent 37% vs 30d 46% (-9pp distribution)
+          - Closed near the day's low (CLV -0.71) — sellers dumped into the volume
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 81,278 Cr. | P/E 26.9 | ROCE 5.61 % | ROE 8.85 % | DivYield 0.61 % | BookVal ₹ 240 | PEG 1.79 (5Y) | PEGY 1.72
+        FUNDAMENTALS (screener.in): MCap ₹ 1,42,172 Cr. | P/E 106 | ROCE 17.8 % | ROE 18.3 % | DivYield 0.08 % | BookVal ₹ 112 | PEG 26.50 (3Y) | PEGY 25.98
+        PROS (screener.in):
+          - Company has been maintaining a healthy dividend payout of 19.0%
+        CONS (screener.in):
+          - Stock is trading at 23.5 times its book value
+          - The company has delivered a poor sales growth of 7.19% over past five years.
+          - Company has a low return on equity of 10.4% over last 3 years.
+          - Company might be capitalizing the interest cost
+        https://www.screener.in/company/LAURUSLABS/consolidated/
+
+Top 9 SELL candidates (high-volume distribution):
+------------------------------------------------------------
+  • ANANDRATHI      (Anand Rathi Wealth Ltd        )  close ₹2465.00  -0.80%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -2)
+        PROS (signals):
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹83.2cr daily turnover)
+        CONS (signals):
+          - 34% off 52-week high
+          - Trading below the 200-day SMA
+          - Closed near the day's low (CLV -1.00) — sellers dumped into the volume
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 40,929 Cr. | P/E 90.0 | ROCE 59.2 % | ROE 47.3 % | DivYield 0.26 % | BookVal ₹ 77.3 | PEG 1.64 (5Y) | PEGY 1.63
         PROS (screener.in):
           - Company is almost debt free.
+          - Company has delivered good profit growth of 54.7% CAGR over last 5 years
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 44.8%
+          - Company has been maintaining a healthy dividend payout of 30.7%
         CONS (screener.in):
-          - The company has delivered a poor sales growth of 10.6% over past five years.
-          - Tax rate seems low
-          - Company has a low return on equity of 9.00% over last 3 years.
-        https://www.screener.in/company/AMBUJACEM/consolidated/
+          - Stock is trading at 31.9 times its book value
+          - Promoter holding has decreased over last quarter: -0.42%
+          - Earnings include an other income of Rs.207 Cr.
+        https://www.screener.in/company/ANANDRATHI/consolidated/
 
-  • EIDPARRY        (EID Parry (India) Ltd         )  close ₹614.60  -0.22%  bias SELL
-        → SELL-LEAN (tech=SELL, signal net -2)
+  • LLOYDSME        (Lloyds Metals & Energy Ltd    )  close ₹1445.90  -6.51%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -3)
         PROS (signals):
-          - Delivery % rising — recent 66% vs 30d 55% (+10pp accumulation)
           - Volume highest in 3 months (HVQ)
-          - Healthy liquidity (~₹15.5cr daily turnover)
+          - Healthy liquidity (~₹72.8cr daily turnover)
         CONS (signals):
-          - Trading near 52-week low (4% of range)
-          - 43% off 52-week high
-          - -41% over the year
+          - 32% off 52-week high
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - Delivery % falling — recent 45% vs 30d 52% (-7pp distribution)
+          - Closed near the day's low (CLV -0.93) — sellers dumped into the volume
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 81,411 Cr. | P/E 15.5 | ROCE 27.3 % | ROE 36.6 % | DivYield 0.07 % | BookVal ₹ 288 | PEG 0.02 (5Y) | PEGY 0.02
+        PROS (screener.in):
+          - Company is expected to give good quarter
+          - Company has delivered good profit growth of 679% CAGR over last 5 years
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 37.7%
+        CONS (screener.in):
+          - Company might be capitalizing the interest cost
+          - Promoter holding has decreased over last 3 years: -4.14%
+        https://www.screener.in/company/LLOYDSME/consolidated/
+
+  • PATANJALI       (Patanjali Foods Ltd           )  close ₹228.45  -23.08%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -7)
+        PROS (signals):
+          - Volume surge — 5d avg is 2.0× the 30d avg
+          - Volume highest in 4 years (HVE) — strongest possible breakout signal
+          - Healthy liquidity (~₹210.5cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (3% of range)
+          - 61% off 52-week high
+          - -42% over the last month
+          - -43% over the last 3 months
+          - -57% over the year
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - High volatility (100% annualised)
+          - Delivery % falling — recent 26% vs 30d 33% (-8pp distribution)
+          - Closed near the day's low (CLV -0.76) — sellers dumped into the volume
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 24,858 Cr. | P/E 12.0 | ROCE 12.1 % | ROE 16.0 % | DivYield 2.19 % | BookVal ₹ 124 | PEG 0.27 (TTM) | PEGY 0.25
+        CONS (screener.in):
+          - Tax rate seems low
+          - Promoter holding has decreased over last 3 years: -5.57%
+        https://www.screener.in/company/PATANJALI/consolidated/
+
+  • NATIONALUM      (National Aluminium Company Ltd)  close ₹271.45  -5.84%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -2)
+        PROS (signals):
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹165.4cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (2% of range)
+          - 39% off 52-week high
           - Bearish SMA stack (close < 20 < 50 < 200)
           - High-volume distribution — HV breakout on a down day
-        FUNDAMENTALS (screener.in): MCap ₹ 10,937 Cr. | P/E 17.1 | ROCE 17.0 % | ROE 7.85 % | DivYield 0.00 % | BookVal ₹ 514 | PEG 2.44 (5Y) | PEGY 2.44
+        FUNDAMENTALS (screener.in): MCap ₹ 49,855 Cr. | P/E 6.97 | ROCE 39.6 % | ROE 29.4 % | DivYield 4.24 % | BookVal ₹ 136 | PEG 0.20 (5Y) | PEGY 0.18
         PROS (screener.in):
-          - Stock is trading at 1.20 times its book value
+          - Company has reduced debt.
+          - Company is almost debt free.
+          - Stock is providing a good dividend yield of 4.24%.
+          - Company has delivered good profit growth of 34.9% CAGR over last 5 years
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 25.7%
+          - Company has been maintaining a healthy dividend payout of 39.7%
+        https://www.screener.in/company/NATIONALUM/consolidated/
+
+  • CUPID           (Cupid Ltd                     )  close ₹292.05  -23.00%  bias STRONG_SELL
+        → SELL-LEAN (tech=STRONG_SELL, signal net -1)
+        PROS (signals):
+          - +291% off 52-week low (turnaround)
+          - Trading above the 200-day SMA
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹486.0cr daily turnover)
+        CONS (signals):
+          - 45% off 52-week high
+          - -30% over the last month
+          - -29% over the year
+          - High volatility (95% annualised)
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 39,271 Cr. | P/E 232 | ROCE 33.9 % | ROE 27.6 % | DivYield 0.00 % | BookVal ₹ 4.19 | PEG 7.73 (5Y) | PEGY 7.73
+        PROS (screener.in):
+          - Company is expected to give good quarter
+          - Promoter holding has increased by 1.45% over last quarter.
+          - Company's working capital requirements have reduced from 151 days to 119 days
         CONS (screener.in):
+          - Stock is trading at 69.8 times its book value
           - Though the company is reporting repeated profits, it is not paying out dividend
-          - Company has a low return on equity of 9.49% over last 3 years.
-          - Dividend payout has been low at 2.63% of profits over last 3 years
-          - Promoter holding has decreased over last 3 years: -3.24%
-        https://www.screener.in/company/EIDPARRY/consolidated/
+        https://www.screener.in/company/CUPID/consolidated/
+
+  • NMDC            (NMDC Ltd                      )  close ₹62.56  -3.53%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -2)
+        PROS (signals):
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹89.5cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (2% of range)
+          - 36% off 52-week high
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 55,002 Cr. | P/E 7.40 | ROCE 27.6 % | ROE 23.4 % | DivYield 5.59 % | BookVal ₹ 41.9 | PEG 1.85 (5Y) | PEGY 0.77
+        PROS (screener.in):
+          - Stock is providing a good dividend yield of 5.59%.
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 23.6%
+          - Company has been maintaining a healthy dividend payout of 41.3%
+        CONS (screener.in):
+          - Contingent liabilities of Rs.24,037 Cr.
+          - Working capital days have increased from 43.7 days to 67.3 days
+        https://www.screener.in/company/NMDC/consolidated/
+
+  • INDIAMART       (Indiamart Intermesh Ltd       )  close ₹1383.10  -2.79%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -3)
+        PROS (signals):
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹11.5cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (2% of range)
+          - 40% off 52-week high
+          - -39% over the year
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 8,318 Cr. | P/E 16.6 | ROCE 28.0 % | ROE 20.7 % | DivYield 2.17 % | BookVal ₹ 385 | PEG 1.51 (5Y) | PEGY 1.26
+        PROS (screener.in):
+          - Company has reduced debt.
+          - Company is almost debt free.
+          - Company has been maintaining a healthy dividend payout of 55.4%
+        CONS (screener.in):
+          - Earnings include an other income of Rs.201 Cr.
+        https://www.screener.in/company/INDIAMART/consolidated/
+
+  • GILLETTE        (Gillette India Ltd            )  close ₹6970.00  -5.21%  bias SELL
+        → HOLD / MIXED (tech=SELL, signal net 0)
+        PROS (signals):
+          - Volume surge — 5d avg is 2.1× the 30d avg
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹14.1cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (7% of range)
+          - Trading below the 200-day SMA
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ Cr. | ROCE % | ROE % | DivYield % | BookVal ₹
+        https://www.screener.in/company/GILLETTE/consolidated/
+
+  • DIXON           (Dixon Technologies (India) Ltd)  close ₹11400.00  -5.94%  bias SELL
+        → HOLD / MIXED (tech=SELL, signal net 0)
+        PROS (signals):
+          - Volume surge — 5d avg is 2.3× the 30d avg
+          - Volume highest in 1 year (HVY)
+          - Healthy liquidity (~₹505.4cr daily turnover)
+        CONS (signals):
+          - Trading below the 200-day SMA
+          - 7-day losing streak
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 69,778 Cr. | P/E 45.0 | ROCE 29.2 % | ROE 25.2 % | DivYield 0.09 % | BookVal ₹ 961 | PEG 1.05 (5Y) | PEGY 1.04
+        PROS (screener.in):
+          - Company is expected to give good quarter
+          - Company has delivered good profit growth of 43.4% CAGR over last 5 years
+          - Company has a good return on equity (ROE) track record: 3 Years ROE 27.5%
+          - Company's median sales growth is 45.8% of last 10 years
+        CONS (screener.in):
+          - Stock is trading at 11.9 times its book value
+          - Earnings include an other income of Rs.838 Cr.
+          - Promoter holding has decreased over last 3 years: -5.30%
+        https://www.screener.in/company/DIXON/consolidated/
 
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).

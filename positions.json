@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-29",
+    "last_checked": "2026-12-30",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-29",
+    "last_checked": "2026-12-30",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-29",
+    "last_checked": "2026-12-30",
     "strategy_version": 1,
     "tranches": [
       {
@@ -18491,7 +18491,7 @@
     "pegy_at_entry": 1.1,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-29",
+    "last_checked": "2026-12-30",
     "dynamic_sl_source": null
   },
   {
@@ -18698,12 +18698,12 @@
         "exit_date": null
       }
     ],
-    "status": "pending",
+    "status": "expired",
     "fill_date": null,
     "fill_price": null,
     "exit_date": null,
     "exit_price": null,
-    "exit_reason": null,
+    "exit_reason": "unconfirmed",
     "days_held": null,
     "pnl_pct": null,
     "atr_14_at_entry": 153.51050301391055,
@@ -18720,7 +18720,7 @@
     "pegy_at_entry": 1.69,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-29",
+    "last_checked": "2026-12-30",
     "dynamic_sl_source": null
   },
   {
@@ -18839,5 +18839,560 @@
     "supertrend_active": false,
     "last_checked": "2026-12-29",
     "dynamic_sl_source": null
+  },
+  {
+    "symbol": "PHOENIXLTD",
+    "name": "Phoenix Mills Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-30",
+    "suggested_close": 2402.3,
+    "entry": 2419.3650000000002,
+    "fill_trigger": 2439.141536444518,
+    "qty": 8,
+    "position_value": 19513.13,
+    "actual_risk_pct": 0.738,
+    "position_pct": 13.214,
+    "risk_pct": 0.75,
+    "stop_pct": 5.676,
+    "stoploss": 2300.705781332894,
+    "original_stoploss": 2300.705781332894,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 2329.4926,
+    "swing_low": 1465.6,
+    "swing_high": 2564.7,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 2577.577291556142
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 2716.013046667766
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 2854.44880177939
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 3243.9438
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 3987.8180000000007
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 79.10614577807098,
+    "reward_risk": 4.876691451649366,
+    "score_total": 93.5,
+    "score_vol": 14.8,
+    "score_delivery": 20.3,
+    "score_trend": 31.7,
+    "score_rs": 15.5,
+    "score_momentum": 9.8,
+    "score_sector": 1.4,
+    "rs_rank_pct": 82.897384305835,
+    "peg_at_entry": 0.8,
+    "pegy_at_entry": 0.8,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-30"
+  },
+  {
+    "symbol": "AUROPHARMA",
+    "name": "Aurobindo Pharma Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-30",
+    "suggested_close": 1948.0,
+    "entry": 1939.85,
+    "fill_trigger": 1949.781501904041,
+    "qty": 16,
+    "position_value": 31196.5,
+    "actual_risk_pct": 0.742,
+    "position_pct": 21.035,
+    "risk_pct": 0.75,
+    "stop_pct": 3.566,
+    "stoploss": 1880.2609885757522,
+    "original_stoploss": 1880.2609885757522,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 1770.848,
+    "swing_low": 1010.0,
+    "swing_high": 1978.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 2019.30201523233
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 2088.8225285606186
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 2158.3430418889075
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 2576.224
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 3233.6800000000003
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 39.72600761616512,
+    "reward_risk": 7.367875661060892,
+    "score_total": 88.6,
+    "score_vol": 14.8,
+    "score_delivery": 20.3,
+    "score_trend": 31.7,
+    "score_rs": 15.5,
+    "score_momentum": 4.9,
+    "score_sector": 1.4,
+    "rs_rank_pct": 86.31790744466801,
+    "peg_at_entry": 27.6,
+    "pegy_at_entry": 20.29,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-30"
+  },
+  {
+    "symbol": "LAURUSLABS",
+    "name": "Laurus Labs Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-30",
+    "suggested_close": 2631.3,
+    "entry": 2729.925,
+    "fill_trigger": 2754.5069062681832,
+    "qty": 6,
+    "position_value": 16527.04,
+    "actual_risk_pct": 0.688,
+    "position_pct": 12.006,
+    "risk_pct": 0.75,
+    "stop_pct": 6.247,
+    "stoploss": 2582.433562390903,
+    "original_stoploss": 2582.433562390903,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 2613.9166000000005,
+    "swing_low": 1448.2,
+    "swing_high": 2931.3,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 2926.5802501454637
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 3098.653594022744
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 3270.7269379000245
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 3847.8558000000003
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 4367.9580000000005
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 98.32762507273168,
+    "reward_risk": 5.336928271625632,
+    "score_total": 83.7,
+    "score_vol": 14.8,
+    "score_delivery": 20.3,
+    "score_trend": 31.7,
+    "score_rs": 15.5,
+    "score_momentum": 0.0,
+    "score_sector": 1.4,
+    "rs_rank_pct": 81.28772635814889,
+    "peg_at_entry": 26.5,
+    "pegy_at_entry": 25.98,
+    "peg_source": "3Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-30"
+  },
+  {
+    "symbol": "SANSERA",
+    "name": "Sansera Engineering Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-30",
+    "suggested_close": 5511.5,
+    "entry": 5444.05,
+    "fill_trigger": 5489.596700620263,
+    "qty": 3,
+    "position_value": 16468.79,
+    "actual_risk_pct": 0.638,
+    "position_pct": 12.914,
+    "risk_pct": 0.75,
+    "stop_pct": 5.808,
+    "stoploss": 5170.769796278424,
+    "original_stoploss": 5170.769796278424,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 5067.4400000000005,
+    "swing_low": 3071.0,
+    "swing_high": 5611.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 5808.423604962101
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 6127.25050930394
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 6446.0774136457785
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 7180.72
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 9149.09
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 182.18680248105062,
+    "reward_risk": 4.364133893443032,
+    "score_total": 73.4,
+    "score_vol": 14.8,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 20.6,
+    "score_momentum": 4.9,
+    "score_sector": 1.4,
+    "rs_rank_pct": 95.77464788732394,
+    "peg_at_entry": 3.24,
+    "pegy_at_entry": 3.23,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-30"
+  },
+  {
+    "symbol": "FLUOROCHEM",
+    "name": "Gujarat Fluorochemicals Ltd",
+    "side": "BUY",
+    "strategy_version": 2,
+    "suggested_on": "2026-12-30",
+    "suggested_close": 5605.5,
+    "entry": 5471.475,
+    "fill_trigger": 5520.957721838119,
+    "qty": 3,
+    "position_value": 16562.87,
+    "actual_risk_pct": 0.693,
+    "position_pct": 11.954,
+    "risk_pct": 0.75,
+    "stop_pct": 6.274,
+    "stoploss": 5174.578668971286,
+    "original_stoploss": 5174.578668971286,
+    "stoploss_source": "dynamic_atr",
+    "strict_stoploss": 5143.6524,
+    "swing_low": 2916.6,
+    "swing_high": 5750.0,
+    "targets": [
+      {
+        "name": "T1",
+        "ratio": 1.0,
+        "price": 5867.336774704952
+      },
+      {
+        "name": "T2",
+        "ratio": 2.0,
+        "price": 6213.715827571786
+      },
+      {
+        "name": "T3",
+        "ratio": 3.0,
+        "price": 6560.094880438619
+      },
+      {
+        "name": "T4",
+        "ratio": 1.618,
+        "price": 7501.0412
+      },
+      {
+        "name": "MAX",
+        "ratio": 0.66,
+        "price": 9305.130000000001
+      }
+    ],
+    "hit_targets": [],
+    "tranches": [
+      {
+        "name": "T1",
+        "qty_pct": 25,
+        "trigger": "T1",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T2",
+        "qty_pct": 25,
+        "trigger": "T2",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "T3",
+        "qty_pct": 30,
+        "trigger": "T3",
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      },
+      {
+        "name": "TRAIL",
+        "qty_pct": 20,
+        "trigger": null,
+        "status": "open",
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_date": null
+      }
+    ],
+    "status": "pending",
+    "fill_date": null,
+    "fill_price": null,
+    "exit_date": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "days_held": null,
+    "pnl_pct": null,
+    "atr_14_at_entry": 197.93088735247656,
+    "reward_risk": 4.751275415013602,
+    "score_total": 73.4,
+    "score_vol": 14.8,
+    "score_delivery": 0.0,
+    "score_trend": 31.7,
+    "score_rs": 20.6,
+    "score_momentum": 4.9,
+    "score_sector": 1.4,
+    "rs_rank_pct": 96.37826961770624,
+    "peg_at_entry": 2.51,
+    "pegy_at_entry": 2.5,
+    "peg_source": "5Y",
+    "supertrend_active": false,
+    "last_checked": "2026-12-30"
   }
 ]
