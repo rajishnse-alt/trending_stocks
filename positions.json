@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "strategy_version": 1,
     "tranches": [
       {
@@ -18491,7 +18491,7 @@
     "pegy_at_entry": 1.1,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "dynamic_sl_source": null
   },
   {
@@ -18885,7 +18885,7 @@
       {
         "name": "MAX",
         "ratio": 0.66,
-        "price": 3987.8180000000007
+        "price": 4048.9749504979
       }
     ],
     "hit_targets": [],
@@ -18927,9 +18927,9 @@
         "exit_date": null
       }
     ],
-    "status": "pending",
-    "fill_date": null,
-    "fill_price": null,
+    "status": "open",
+    "fill_date": "2026-12-31",
+    "fill_price": 2439.141536444518,
     "exit_date": null,
     "exit_price": null,
     "exit_reason": null,
@@ -18949,7 +18949,8 @@
     "pegy_at_entry": 0.8,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31",
+    "dynamic_sl_source": null
   },
   {
     "symbol": "AUROPHARMA",
@@ -19060,7 +19061,8 @@
     "pegy_at_entry": 20.29,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31",
+    "dynamic_sl_source": null
   },
   {
     "symbol": "LAURUSLABS",
@@ -19171,7 +19173,8 @@
     "pegy_at_entry": 25.98,
     "peg_source": "3Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31",
+    "dynamic_sl_source": null
   },
   {
     "symbol": "SANSERA",
@@ -19218,7 +19221,7 @@
       {
         "name": "MAX",
         "ratio": 0.66,
-        "price": 9149.09
+        "price": 9112.730523029637
       }
     ],
     "hit_targets": [],
@@ -19260,9 +19263,9 @@
         "exit_date": null
       }
     ],
-    "status": "pending",
-    "fill_date": null,
-    "fill_price": null,
+    "status": "open",
+    "fill_date": "2026-12-31",
+    "fill_price": 5489.596700620263,
     "exit_date": null,
     "exit_price": null,
     "exit_reason": null,
@@ -19282,7 +19285,8 @@
     "pegy_at_entry": 3.23,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31",
+    "dynamic_sl_source": null
   },
   {
     "symbol": "FLUOROCHEM",
@@ -19329,7 +19333,7 @@
       {
         "name": "MAX",
         "ratio": 0.66,
-        "price": 9305.130000000001
+        "price": 9164.789818251278
       }
     ],
     "hit_targets": [],
@@ -19371,9 +19375,9 @@
         "exit_date": null
       }
     ],
-    "status": "pending",
-    "fill_date": null,
-    "fill_price": null,
+    "status": "open",
+    "fill_date": "2026-12-31",
+    "fill_price": 5520.957721838119,
     "exit_date": null,
     "exit_price": null,
     "exit_reason": null,
@@ -19393,6 +19397,7 @@
     "pegy_at_entry": 2.5,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31",
+    "dynamic_sl_source": null
   }
 ]
