@@ -7751,7 +7751,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "strategy_version": 1,
     "tranches": [
       {
@@ -7922,7 +7922,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "strategy_version": 1,
     "tranches": [
       {
@@ -11406,7 +11406,7 @@
     "exit_reason": null,
     "days_held": null,
     "pnl_pct": null,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "strategy_version": 1,
     "tranches": [
       {
@@ -18491,7 +18491,7 @@
     "pegy_at_entry": 1.1,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "dynamic_sl_source": null
   },
   {
@@ -18855,9 +18855,9 @@
     "position_pct": 13.214,
     "risk_pct": 0.75,
     "stop_pct": 5.676,
-    "stoploss": 2300.705781332894,
+    "stoploss": 2323.5700112376867,
     "original_stoploss": 2300.705781332894,
-    "stoploss_source": "dynamic_atr",
+    "stoploss_source": "atr_trail_backfill",
     "strict_stoploss": 2329.4926,
     "swing_low": 1465.6,
     "swing_high": 2564.7,
@@ -18949,7 +18949,7 @@
     "pegy_at_entry": 0.8,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "dynamic_sl_source": null
   },
   {
@@ -19061,7 +19061,7 @@
     "pegy_at_entry": 20.29,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "dynamic_sl_source": null
   },
   {
@@ -19173,7 +19173,7 @@
     "pegy_at_entry": 25.98,
     "peg_source": "3Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "dynamic_sl_source": null
   },
   {
@@ -19191,9 +19191,9 @@
     "position_pct": 12.914,
     "risk_pct": 0.75,
     "stop_pct": 5.808,
-    "stoploss": 5170.769796278424,
+    "stoploss": 5263.079096544251,
     "original_stoploss": 5170.769796278424,
-    "stoploss_source": "dynamic_atr",
+    "stoploss_source": "atr_trail_backfill",
     "strict_stoploss": 5067.4400000000005,
     "swing_low": 3071.0,
     "swing_high": 5611.0,
@@ -19285,7 +19285,7 @@
     "pegy_at_entry": 3.23,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "dynamic_sl_source": null
   },
   {
@@ -19303,9 +19303,9 @@
     "position_pct": 11.954,
     "risk_pct": 0.75,
     "stop_pct": 6.274,
-    "stoploss": 5174.578668971286,
+    "stoploss": 5322.845765592588,
     "original_stoploss": 5174.578668971286,
-    "stoploss_source": "dynamic_atr",
+    "stoploss_source": "atr_trail_backfill",
     "strict_stoploss": 5143.6524,
     "swing_low": 2916.6,
     "swing_high": 5750.0,
@@ -19397,7 +19397,7 @@
     "pegy_at_entry": 2.5,
     "peg_source": "5Y",
     "supertrend_active": false,
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "dynamic_sl_source": null
   }
 ]

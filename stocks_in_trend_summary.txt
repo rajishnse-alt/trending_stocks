@@ -3,10 +3,37 @@ For educational and fundamental analysis only !
 Caution while investing !
 Nothing in this report is investment advice. Do your own research, consult a SEBI-registered advisor, and trade at your own risk.
 
-NSE bhavcopy analysis — generated 2026-12-31 19:31 IST
+NSE bhavcopy analysis — generated 2027-01-01 19:30 IST
 ============================================================
 
-Pure_on_Volume hits (BUY): 4
+Pure_on_Volume hits (BUY): 2
+Recommendations: 0 BUY  +  1 SELL
+
+Top 1 SELL candidates (high-volume distribution):
+------------------------------------------------------------
+  • UTIAMC          (UTI Asset Management Company L)  close ₹796.60  -1.53%  bias STRONG_SELL
+        → STRONG SELL (tech=STRONG_SELL, signal net -2)
+        PROS (signals):
+          - Volume surge — 5d avg is 2.2× the 30d avg
+          - Delivery % rising — recent 69% vs 30d 60% (+9pp accumulation)
+          - Volume highest in 3 months (HVQ)
+          - Healthy liquidity (~₹7.3cr daily turnover)
+        CONS (signals):
+          - Trading near 52-week low (4% of range)
+          - 32% off 52-week high
+          - -28% over the year
+          - Bearish SMA stack (close < 20 < 50 < 200)
+          - Closed near the day's low (CLV -0.86) — sellers dumped into the volume
+          - High-volume distribution — HV breakout on a down day
+        FUNDAMENTALS (screener.in): MCap ₹ 10,240 Cr. | P/E 18.5 | ROCE 15.6 % | ROE 10.3 % | DivYield 5.02 % | BookVal ₹ 343 | PEG 9.25 (3Y) | PEGY 2.64
+        PROS (screener.in):
+          - Company is almost debt free.
+          - Stock is providing a good dividend yield of 5.02%.
+          - Company has been maintaining a healthy dividend payout of 96.4%
+        CONS (screener.in):
+          - The company has delivered a poor sales growth of 7.84% over past five years.
+        https://www.screener.in/company/UTIAMC/consolidated/
+
 
 — BUY = the active entry gate in strategy_config.json, ranked by score and capped per day. SELL = a high-volume distribution day (HV breakout that closed down).
   PROS / CONS (signals)   = derived from price/volume panel data (52-w position, SMA stack, returns, volatility, delivery & volume trend, CLV).
